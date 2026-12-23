@@ -23,15 +23,15 @@
      "https://cdn2.steamgriddb.com/grid/02504d5e5b523176e8f1851cf9b55bc1.png",
      "https://cdn2.steamgriddb.com/grid/cf85ef389ec4844abd4ca660d466ade8.png",
      "https://cdn2.steamgriddb.com/grid/839b40acaddaca6f72e841baec4aec67.png",
+     "https://cdn2.steamgriddb.com/grid/2648990d57fb25605ba9df3a78cadbc1.png",
+     "https://cdn2.steamgriddb.com/grid/e56d4e0317f17a2e72073927548a8214.png",
      "https://cdn2.steamgriddb.com/grid/829525ebc1447dee344d33c3dda2aa3b.png",
      "https://cdn2.steamgriddb.com/grid/8134722f4618d854d1c1e4c6f7f926e3.jpg",
      "https://cdn2.steamgriddb.com/grid/b5661c9e07dc6359eafe5f77f1c95b3c.png",
      "https://cdn2.steamgriddb.com/grid/4e20c80fbf9c74e63417f5039895be28.png",
      "https://cdn2.steamgriddb.com/grid/18d580a846e420d8add9ab33a2d65b07.png",
      "https://cdn2.steamgriddb.com/grid/5f031cc1b5099688871e80417fbf37fe.png",
-     "https://cdn2.steamgriddb.com/grid/40c04ad341ece5b39528b39eebaf56e3.jpg",
-     "https://cdn2.steamgriddb.com/grid/2f4e7bdc72e5d99de15c6443d4c9f342.png",
-     "https://cdn2.steamgriddb.com/grid/0c88b44d11d67935878e6ac8e43a4750.png"
+     "https://cdn2.steamgriddb.com/grid/40c04ad341ece5b39528b39eebaf56e3.jpg"
     ],
     "bgs": [
      "https://cdn2.steamgriddb.com/hero/71d1c0c06e1ab5049644acb5cc69a090.png",
@@ -62,7 +62,7 @@
      "https://cdn2.steamgriddb.com/logo/1ac102e862cdddcedb2368d4a7c0c6c5.png"
     ]
    },
-   "stars": 6157,
+   "stars": 6184,
    "rel": {
     "tag": "v0.7.2-beta.1",
     "name": "Savage Wind 0.7.2 (0.7.2-beta.1)",
@@ -70,7 +70,7 @@
     "date": "2026-12-21T01:31:21Z",
     "body": "**Savage Wind 0.7.2: new options, more speed and code mods.**\n\n> [!IMPORTANT]\n> **No game files are included.** You need your own legally obtained copy of the game, updated to **version 1.9.0**\n> (and the DLC, version 3.0, if you want it), extracted from **your own** Nintendo Switch. Savage Wind provides no game\n> files, keys, firmware, dumping or decryption tools, or instructions to obtain any of them, and it never decrypts\n> anything. The game code is recompiled on your machine, from your files, for your own use only: don't share it.\n> Respect the copyright laws of your country. This is a fan project, not affiliated with or endorsed by Nintendo.\n\n## Downloads\n\n| File | For | Status |\n|---|---|---|\n| `SavageWind-0.7.2-beta.1-windows.zip` | Windows 10 or later, x86-64 | Supported |\n| `Savage_Wind-0.7.2-beta.1-x86_64.AppImage` | Linux x86-64 with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36, Arch, SteamOS...) | Supported |\n| `Savage_Wind-0.7.2-beta.1-aarch64.AppImage` | Linux on ARM64 with a Vulkan 1.3 driver | **Highly experimental** |\n\nThe `.sig` files next to them are what Savage Wind checks before it installs an update: you don't need them.\n\n## Updating to 0.7.2\n\n**From 0.5.1 or later:** Savage Wind Configuration offers it: press **Update**. On the first start the game code is\nbuilt again for this version (a few minutes). Your game files, saves and settings stay.\n\n**From 0.5.0 or older:** by hand, once: extract the zip over your old folder (Windows), or use the new AppImage (Linux).\n\n## What's new\n\nNew options from the community and from us, more speed on PC and on the Steam Deck, mods that bring their own code,\nand a long list of fixes: Tilink Beats, Mirrored world, settings search, code mods and code patches, every game file\nchecked at setup, NVIDIA Reflex and save history.\n\n### Known issues (still working on them)\n\n- **FSR 4 on AMD Radeon RX 6000 and RX 7000 is slow on Vulkan.** In AMD's own FSR sample on an RX 6800 XT at\n  1440p, FSR 4 costs about "
    },
-   "relAt": 1797934532266
+   "relAt": 1798020053419
   },
   {
    "id": "zelda64",
@@ -90,6 +90,7 @@
     "logo": "https://cdn2.steamgriddb.com/logo/fe8c15fed5f808006ce95eddb7366e35.png",
     "icons": [
      "https://cdn2.steamgriddb.com/grid/2e95cf67c0bc0e02e053f0c76d6633ee.png",
+     "https://cdn2.steamgriddb.com/grid/2b46f39ae69814ee29692257a4400b01.png",
      "https://cdn2.steamgriddb.com/grid/b592aa797da9aa43760af5ee1bdee128.jpg",
      "https://cdn2.steamgriddb.com/grid/33a77c6cfdb8263ce5e5070e5a712bdb.jpg",
      "https://cdn2.steamgriddb.com/grid/c91dd6b9731073e2772b769b1610d812.jpg",
@@ -99,8 +100,7 @@
      "https://cdn2.steamgriddb.com/grid/3fac785df966282c5fc1e45cc9e8d952.png",
      "https://cdn2.steamgriddb.com/grid/8949d6b8999ad66c91c2b28cae245fef.png",
      "https://cdn2.steamgriddb.com/grid/37ea2a58f3e8a5459e3c9e4d723e47ab.png",
-     "https://cdn2.steamgriddb.com/grid/7b907737550f6ce9bcf3eb9ac0608219.png",
-     "https://cdn2.steamgriddb.com/grid/28163b1da16a3d64a38ab0a9e95afd0d.png"
+     "https://cdn2.steamgriddb.com/grid/7b907737550f6ce9bcf3eb9ac0608219.png"
     ],
     "bgs": [
      "https://cdn2.steamgriddb.com/hero/25fa2d39a0143f1f30c36eece145a526.png",
@@ -131,7 +131,7 @@
      "https://cdn2.steamgriddb.com/logo/3a25990f588d9e943df1bb4f5d4c374b.png"
     ]
    },
-   "stars": 7836,
+   "stars": 7840,
    "rel": {
     "tag": "v1.2.2",
     "name": "v1.2.2",
@@ -139,7 +139,7 @@
     "date": "2025-08-27T00:58:35Z",
     "body": "1.2.2 Changelog:\r\n* Hotfix for an issue that caused bad frame pacing on some multi-monitor setups.\r\n\r\n> [!NOTE]\r\nWondering about your save data when upgrading? Don't worry! Your save data is stored separately to the game itself. You can overwrite your old version and your save data will still be there, completely intact, and will work on the new version.\r\n\r\n> [!NOTE]  \r\n> **Intel GPU users:** Using outdated Intel drivers may cause the game to crash or cause graphical glitches. Please make sure your drivers are up-to-date before playing.\r\n>\r\n> [Intel HD 11th+ Gen/Intel Arc/Iris Xe](https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html)\r\n> [Intel HD 7th-10th Gen](https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)\r\n> [Intel HD 6th Gen](https://www.intel.com/content/www/us/en/download/762755/intel-6th-10th-gen-processor-graphics-windows.html)\r\n>\r\n> Do not use your operating system or driver suite to check for driver updates, sometimes these updates are not distributed by vendors. Always check Intel's website for the latest drivers."
    },
-   "relAt": 1797934532910
+   "relAt": 1798020053957
   },
   {
    "id": "hookshot",
@@ -155,15 +155,15 @@
    "art": {
     "id": 5532594,
     "name": "The Legend of Zelda: Ocarina of Time",
-    "icon": "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
+    "icon": "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
     "bg": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
     "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
     "icons": [
-     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
      "https://cdn2.steamgriddb.com/grid/5418616f92f0dd541a21ac6a025f4db7.jpg",
      "https://cdn2.steamgriddb.com/grid/a35042f06ced21ea32707894c9469b4c.png",
      "https://cdn2.steamgriddb.com/grid/23049c7f95172d4ff35f659d4cd0beb3.png",
+     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/0f8a3a4ade2db56faad8cece2a2977ec.jpg",
      "https://cdn2.steamgriddb.com/grid/9ff04ae82ef6f710c5955c478a69bec1.png",
      "https://cdn2.steamgriddb.com/grid/edc91a64d29e7799e2e9499fca902bb9.png",
@@ -261,7 +261,7 @@
      "https://cdn2.steamgriddb.com/logo/5dc87941eefd678972f3a2e91df56f32.png"
     ]
    },
-   "stars": 9363,
+   "stars": 9388,
    "rel": {
     "tag": "v0.5.3",
     "name": "0.5.3",
@@ -269,7 +269,7 @@
     "date": "2026-12-14T19:56:12Z",
     "body": "> [!WARNING]\r\n> I have not tested the Linux build myself: it is tested by the community only. DLSS is tested by the community only too: I don't have the hardware for it. If either does not work on your PC, tell us in a new issue and attach your log.\r\n\r\nTo update, run the new installer on your existing install folder. It keeps your game files, saves and `totk.ini`, and rebuilds `totk.exe` and the shaders.\r\n\r\n> [!TIP]\r\n> If the frame-time graph is a pulse or a sawtooth while the graphics card is the limit, set `sync_ahead_mask = 0` in `totk.ini` and restart. This switch has been on since 0.5.2.\r\n>\r\n> If something is wrong, try one of new default parameters below. Set that one to <code>0</code> in <code>totk.ini</code>, restart, and tell us which one in a new issue.\r\n\r\n<details>\r\n<summary>New default parameters</summary>\r\n\r\n- `bind_inc`: a lost device (`-4`) or a wrong picture. A binding from the previous draw stuck.\r\n- `bind_fast`: the same, after `bind_inc` alone did not fix it.\r\n- `draw_memo`: the wrong shader, or a surface read from the wrong target.\r\n- `usnap_fast`: shading or a position that does not match the draw, as if the shader constants were stale.\r\n- `pipe_keep`: depth, stencil, or which side of a surface is drawn, looks wrong.\r\n- `prog_trim`: a material uses the wrong shader.\r\n- `rec_copy`: a lost device or a wrong picture, or the game falls behind on a CPU with no spare core.\r\n- `texchk_push`: a texture stays on an old frame after its memory changed.\r\n- `done_first`: a new hitch or a crash while an area streams in.\r\n- `pool_fini_last`: a lost device while a buffer is freed, mostly on integrated graphics.\r\n- `tex_raw`: a plain texture looks wrong.\r\n- `astc_band`: a large compressed texture looks striped or wrong.\r\n- `wb_fast`: a texture the GPU just drew looks wrong, often while the camera turns.\r\n- `wb_grass_lag`: cut grass is a frame behind. Turning it off brings a long frame about every 17 frames when the card is the limit.\r\n- `horse_spur_chime_fix`: t"
    },
-   "relAt": 1797934572800
+   "relAt": 1798020060144
   },
   {
    "id": "ultratears",
@@ -330,7 +330,7 @@
      "https://cdn2.steamgriddb.com/logo/5dc87941eefd678972f3a2e91df56f32.png"
     ]
    },
-   "stars": 1004,
+   "stars": 1007,
    "rel": {
     "tag": "v0.4.0",
     "name": "UltraTears 0.4.0",
@@ -338,7 +338,7 @@
     "date": "2026-11-11T22:52:05Z",
     "body": "**UltraTears 0.4.0** builds a native version of *Tears of the Kingdom* 1.4.3 for Windows, Linux and the Steam Deck from your own dumped copy. No game files, keys or Nintendo code are included.\r\n\r\n**A smoother and faster game, the Steam Deck at 40 fps, FSR 3.1, mods, keyboard and mouse.**\r\n\r\n- **Smoother and faster:** the GPU starts on a frame while it is still being recorded, the game's code is built with a run profile, and far fewer hitches while the world streams in. Shrines run at full speed.\r\n- **Steam Deck: at least 40 fps in about 95 % of places.** Recommended for now: frame limit 40 in the launcher, the frame limit off in the Steam overlay, and 80 Hz on a Steam Deck OLED (45 fps works too).\r\n- **FSR 3.1 and SMAA:** temporal upscaling with per-object motion in place of the game's FSR 1, and SMAA 1x in place of its FXAA.\r\n- **Mods and cheats:** a `mods` folder in the emulators' layout; RomFS mods, ExeFS patches and Atmosphere cheats, each switched on or off in the launcher's new **Mods** tab without rebuilding the game.\r\n- **Keyboard and mouse made for the PC:** a new key layout, the mouse turns every camera and aims, mouse buttons bindable, sensitivity and inversion in the launcher.\r\n- **Controllers:** an Xbox / Steam Deck layout, every button and key bindable, button prompts that follow your bindings, stick and gyro dead zones; the launcher works with a controller.\r\n- **Fixes:** no more stripes on distant islands when the camera turns, grass can be cut and burnt, particles move again, shrine walls no longer flicker, desert sand no longer rises into walls, the rope at the Popla tower no longer tears; crashes with Recall / Ultrahand, when naming a horse and with Chinese or Korean text; installs in folders with spaces or `:` in the name.\r\n\r\n**This is a big update:** the game is rebuilt almost from the start, about 30-40 minutes on a PC, longer on a Steam Deck. Update when you are ready to wait that long; saves stay. Accept it in the launcher, or by hand: extract"
    },
-   "relAt": 1797934573378
+   "relAt": 1798020060784
   },
   {
    "id": "weeping",
@@ -399,7 +399,7 @@
      "https://cdn2.steamgriddb.com/logo/5dc87941eefd678972f3a2e91df56f32.png"
     ]
    },
-   "stars": 357,
+   "stars": 356,
    "rel": {
     "tag": "v0.1.10.1",
     "name": "v0.1.10.1: chest softlock, exclusive fullscreen modes, quick menus, Recall on wide screens, fixes",
@@ -407,7 +407,7 @@
     "date": "2026-11-08T02:59:45Z",
     "body": "## Fixes\n\n- **Treasure chest with a full inventory** (#106): the full-pouch strip is now handled as a menu, so picking an item or leaving it works (E, Esc, Space, the pad) and the chest should no longer leave the game stuck (not yet checked in play by us). If you still get stuck, tell us where.\n- **Exclusive fullscreen** (Display > Fullscreen mode): a resolution is found on monitors that list more than 512 display modes (a 1440p panel with 590 entries had no 1920x1080 @ 240). When Windows changes the display mode behind the game, or the window ends up off its monitor after a display change, the game sets its mode again and covers the monitor again.\n- **F10 > Controls > Reset this page to defaults** no longer leaves Keyboard layout on Custom.\n- **Recall on wider screens (game 1.0.0):** the Recall reticle is placed for 21:9, 32:9, 16:10 and 3:2 screens. In our tests at 21:9 and 32:9 it reaches the edges of the screen and the HUD sits in the corners; aiming it at a target and the Recall ring there are not yet checked by us, nor 16:10 and 3:2 in play.\n- **Game 1.4.3 (beta), shadows** (#97): in one player's tests the inventory crash on 1.4.3 came at Shadow resolution 2 only (1.5 and 1.75 were fine; 1.0.0 is clean at 2). On any game version other than 1.0.0 the shadow resolution is now held at 1.75 (a saved 2 or the High / Ultra presets land at 1.75; F10 shows it as `2.00 (-> 1.75)`). Game 1.0.0 is unchanged. Not yet tried by us on 1.4.3 at High: our 1.4.3 test runs used the default settings.\n- **Game 1.4.3 (beta), upscalers:** DLSS, XeSS, FSR and frame generation now recognise 1.4.3's own upscale pass, so at the 1600x900 tier they take it over as they do on 1.0.0. We checked it with DLSS on an RTX 5080; XeSS, FSR and frame generation on 1.4.3 are not yet tried by us.\n- **Quick menus** (weapon, shield, bow, rune and the like wheels): they no longer drop to 60 fps for 3 to 4 seconds while the button is held; the Switch's input timing now ends 100 ms after the menu opens, a"
    },
-   "relAt": 1797934573950
+   "relAt": 1798020061359
   },
   {
    "id": "unleashed",
@@ -468,7 +468,7 @@
      "https://cdn2.steamgriddb.com/logo/f1065df425b8158899221b2c10bbf507.png"
     ]
    },
-   "stars": 5504,
+   "stars": 5507,
    "rel": {
     "tag": "v1.0.3",
     "name": "v1.0.3",
@@ -476,7 +476,7 @@
     "date": "2025-04-03T22:04:45Z",
     "body": "> [!NOTE]\r\n> Updates for Unleashed Recompiled do not need a complete reinstallation of the game.\r\n>\r\n> Your save data and configuration will remain intact from the previous release.\r\n>\r\n\r\n> [!WARNING]\r\n> If your antivirus software flags Unleashed Recompiled, it is a false positive. Builds downloaded from this page are always going to be safe.\r\n\r\n> [!WARNING]\r\n> If you previously launched Unleashed Recompiled via Windows Search and successfully installed the game, your game files have likely been installed to System32.\r\n>\r\n> If this is the case, please reinstall the game using the installer. Your save data and configuration will remain intact from the previous installation.\r\n\r\n## How to Update\r\n\r\n### Windows\r\n\r\n- Extract the `*.zip` file on top of your current installation. **Do not extract the update and attempt to run it in a different folder.**\r\n- When asked if you want to overwrite your files, click **Yes**.\r\n\r\n### Linux (Flatpak)\r\n\r\n- Extract the `*.zip` file and double-click on the Flatpak.\r\n- Discover will bring up Unleashed Recompiled. Click **Remove**. **Do not delete the application's data, or you'll need to reinstall the game**.\r\n- When the process is complete, simply click **Install** again.\r\n\r\n## Changelog\r\n\r\n* Implemented additional safeguards to prevent crashes on startup. (#1459, #1480)\r\n* Fixed a rare race condition where the game could crash during loading screens. (#1486)\r\n* Fixed an issue where selecting anti-aliasing levels unavailable to the hardware would crash the game. (#1446)\r\n* Fixed an issue where integrated Intel GPUs had extremely slow loading times and took too long to load terrain in stages like Rooftop Run. (#1421)\r\n* Fixed the whale in Cool Edge not having reflections. (#1441)\r\n* Fixed an issue where the ending staff roll text was cropped at narrow aspect ratios. (#1489)\r\n* Fixed the Shop/Hotdog Stand title backgrounds shifting away from the text at narrow aspect ratios. (#1425)\r\n* Fixed the art book from Sandra (\"Quiz Lady\") being u"
    },
-   "relAt": 1797934574471
+   "relAt": 1798020061910
   },
   {
    "id": "dinoplanet",
@@ -524,7 +524,7 @@
     "date": "2026-05-31T00:23:46Z",
     "body": "> [!NOTE]\r\n> **Mod Compatibility**: Dinomod Enhanced must be updated to the latest version to play this recomp release (v0.9.0+ is required). Additionally, the Asset Repacker mod has been superseded by new built-in recomp functionality and should be uninstalled (Dinomod Enhanced no longer requires it).\r\n> The latest version of each mod can be found on [Thunderstore](https://thunderstore.io/c/dinosaur-planet-recompiled/).\r\n\r\n#### New\r\n- Dinosaur Planet can now be experienced at any framerate you want without affecting gameplay! This setting can be found under `Graphics -> Framerate`. **Please note:** While the majority of the game now supports this, the setting is still a work in progress and you will experience minor graphical glitches when active.\r\n- The HUD can now be adjusted for widescreen display. This setting can be found under `Graphics -> HUD Placement`.\r\n- Widescreen is no longer considered experimental. Feel free to set `Graphics -> Aspect Ratio` to Expand if it's not already set. **Note:** Playing at aspect ratios wider than 16:9 is not recommended. Wider aspects may encounter graphical issues.\r\n- HUD and minimap visibility can now be adjusted in the General settings tab.\r\n- The launcher background has been redesigned, thanks to [@rustyspottedcats](https://github.com/rustyspottedcats)!\r\n\r\n#### Changes\r\n- The cheats debug UI menu has been overhauled and now includes an inventory editor.\r\n- The game's icon is now higher quality.\r\n- Removed the '60 Hz Gameplay' option. Mods now have control over this.\r\n\r\n#### Bug Fixes\r\n- Motion blur and framebuffer effects will now display correctly.\r\n- Fixed glitchy font glyph rendering when text was display along the edge of a scissor.\r\n- Screens (\"Krystal/Sabre's Adventure\") now correctly fill the whole screen in widescreen.\r\n- Letterboxing animations now correctly reach the intended height.\r\n- Toggling fullscreen via a hotkey will now correctly save the adjusted fullscreen setting.\r\n\r\n#### Patches\r\n- Main graphics buffe"
    },
-   "relAt": 1797934574977
+   "relAt": 1798020062493
   },
   {
    "id": "goemon64",
@@ -572,7 +572,7 @@
     "date": "2026-01-31T15:40:34Z",
     "body": "* Background music and sound effects volume slider added\r\n* User interface overhaul\r\n* Fix issues related to some controllers not being detected\r\n* Scheduler improvements to prevent lockups when severe slowdown occurs\r\n* ROM decompression routine implemented for use at first boot and with mods\r\n* Translation lookaside buffer emulation removed in favor of converting the overlays into using relocations\r\n* Improved modding support, also allowing actor code to be modified thanks to the change above\r\n* RT64 library was updated to latest version, now using `plume` as the backend renderer\r\n* The above should also get some integrated Intel GPUs with buggy drivers to work by falling back to the Vulkan renderer\r\n* Improved skybox rendering"
    },
-   "relAt": 1797934575521
+   "relAt": 1798020063120
   },
   {
    "id": "cv64",
@@ -628,15 +628,15 @@
      "https://cdn2.steamgriddb.com/logo/80c0e8c4457441901351e4abbcf8c75c.png"
     ]
    },
-   "stars": 34,
+   "stars": 35,
    "rel": {
-    "tag": "Releases",
-    "name": "Claude Bravo (1.1)",
-    "url": "https://github.com/spacefarergames/CV64-Recomp/releases/tag/Releases",
-    "date": "2026-02-15T16:11:15Z",
-    "body": "Includes all the new features and enchancements in the CV64 1.1 Recomp, including all HD Textures and gameplay additions.\r\nFor Win64. Extract and run CV64_Recomp.exe\r\n\r\nNo setup is needed, and all changes can be made through Settings on the game window, or advanced users can modify the INIS in the patches folder.\r\n\r\nWe have left some save files behind, you are free to delete them from the 'save' folder to start afresh.\r\n\r\nYou don't need a ROM to run this port!"
+    "tag": "v2.0.2",
+    "name": "Castlevania 64 HD Recomp 2.0.2 - Native HD Remaster",
+    "url": "https://github.com/spacefarergames/CV64-Recomp/releases/tag/v2.0.2",
+    "date": "2026-12-23T09:11:11Z",
+    "body": "# Castlevania 64 HD Recomp 2.0.2\n\n**Spacefarer Retro Remasters | Native PC HD remaster**\n\nThe Windows player download now bundles the complete updated **16,692-entry HD texture pack**, including **1,015 additional completed replacements since 2.0.1**, together with the HD models, Upscayl Lite worker and portable runtime.\n\n## Download and play\n\nDownload **Castlevania64-HD-Recomp-2.0.2-Windows-x64.zip**, extract the whole archive into a writable folder and run **Launch Castlevania 64 HD Recomp.cmd** or **CV64Recompiled.exe**. Supply your own **Castlevania (USA) 1.0** ROM; no ROM or player saves are included. No separate texture-pack download is needed.\n\nBack up existing saves, settings and custom texture overrides before updating. When moving from the older implementation, use a fresh folder and do not merge legacy plugins or executables. Launcher-managed updates retain their separate data folder.\n\n## New and improved\n\n- **Draw distance without fog changes:** a new Graphics switch raises native loaded-model visibility limits by up to 50%. Original values are restored before frustum and fog math; projection and fog settings are unchanged.\n- **More stable shadows:** persistent world-plane caches, accurate receiving-surface heights, clipped boundary geometry and seamless padded filtering address patchy edges and tile seams. Budget transitions blend smoothly, with bounded mask rebuilds rather than full-cache resets. Actor shadow edges also follow receiving geometry.\n- **Actual version branding:** the launcher heading and version label now agree; future releases automatically show their running version. Command-line help follows it too.\n- **Full-pack foliage profile:** the entire texture library is indexed. Six more grass/shrub/ivy surfaces are approved, and 53 green stone, prop and UI false positives are excluded.\n- **Better foliage color and placement:** native RGBA32, palette and intensity-alpha formats are decoded correctly. Grass follows the green portions of grass/di"
    },
-   "relAt": 1797934576072
+   "relAt": 1798020063630
   },
   {
    "id": "snap64",
@@ -697,7 +697,7 @@
      "https://cdn2.steamgriddb.com/logo/e5e580bb7e6f5e01ecf1be2c21a834e7.png"
     ]
    },
-   "stars": 151,
+   "stars": 152,
    "rel": {
     "tag": "v1.1.9",
     "name": "Snap64 Recomp 1.1.9",
@@ -705,7 +705,7 @@
     "date": "2026-11-30T23:16:06Z",
     "body": "<p align=\"center\">\n<img src=\"https://raw.githubusercontent.com/JackandBeans/Snap64Recomp/v1.1.9/docs/screenshots/01t-title-119.png\" width=\"420\" alt=\"The title screen\">\n<img src=\"https://raw.githubusercontent.com/JackandBeans/Snap64Recomp/v1.1.9/docs/screenshots/04c-beach-widescreen-112.png\" width=\"420\" alt=\"The Beach in Widescreen: Surfing Pikachu\">\n</p>\n<p align=\"center\">\n<img src=\"https://raw.githubusercontent.com/JackandBeans/Snap64Recomp/v1.1.9/docs/screenshots/33-graphics-page-preset-119.png\" width=\"420\" alt=\"The Graphics page: the new Preset row chosen, with its help line\">\n<img src=\"https://raw.githubusercontent.com/JackandBeans/Snap64Recomp/v1.1.9/docs/screenshots/13-printer-stars.png\" width=\"420\" alt=\"The Snap Station's printer, three stars\">\n</p>\n\n**Snap64 Recomp** is a native port of *Pokémon Snap* (Nintendo 64, US release) made by static recompilation: the game's own code runs on your PC, the port only hosts it, and everything about how it *looks* is off unless you turn it on. **1.1.9** adds three rows to the Graphics page, a Preset that turns the improvements on in one step, a HUD row and Pokemon Detail, makes the game playable on a Mac with an Intel GPU, keeps the opening movie's river flowing and a sleeping Vileplume's smoke whole under Cutscene Fix, and leaves Fast Forward off until you pick a speed.\n\n> [!NOTE]\n> **Snap64 Recomp is released only on this repository's\n> [Releases](https://github.com/JackandBeans/Snap64Recomp/releases) page.**\n> Copies posted anywhere else are not the project's. On Windows the port is\n> a ZIP holding a folder with `Snap64Recomp.exe`, and nothing has to be\n> installed. It opens no network connection and asks for no account or\n> password. Each file has a `.sha256` beside it, and [SECURITY.md](https://github.com/JackandBeans/Snap64Recomp/blob/main/SECURITY.md) says how to check a download.\n\n## Downloads\n\n| File | For |\n| --- | --- |\n| `Snap64Recomp-1.1.9-win64.zip` | Windows 10 (version 1809 or newer) or 11, 64-bit, with a"
    },
-   "relAt": 1797934576615
+   "relAt": 1798020064187
   },
   {
    "id": "tomba",
@@ -755,7 +755,7 @@
     "date": "2026-12-09T22:04:58Z",
     "body": "Removes the retired shared Frame interpolation, Smooth motion and\r\nSmooth-motion method controls. The newer Frame Interpolation mod remains\r\navailable in Mods for the supported USA disc, and works alongside Widescreen.\r\nIts Frame rate dropdown defaults to Display refresh rate and also offers 360,\r\n240, 180, 165, 144, 120 and 60. The choice is saved; gameplay keeps its original\r\nspeed. OpenGL with the render and present threads is required.\r\n\r\nPause-screen darkening covers the full widescreen view consistently in native\r\nand interpolated images.\r\n\r\nUpdates the shared engine and launcher together, including the controller\r\nType and Input selections. Existing saved choices remain authoritative.\r\n"
    },
-   "relAt": 1797934577137
+   "relAt": 1798020064794
   },
   {
    "id": "mmx4",
@@ -811,7 +811,7 @@
      "https://cdn2.steamgriddb.com/logo/a97ced0e05cd51d0a97a520710e784c1.png"
     ]
    },
-   "stars": 154,
+   "stars": 155,
    "rel": {
     "tag": "v1.0.33",
     "name": "Mega Man X4 Recomp 1.0.33",
@@ -819,7 +819,7 @@
     "date": "2026-11-23T11:47:23Z",
     "body": "Spanish Text Translation now follows the host's selection in co-op. Each player uses a verified local copy of the translation, and leaving the match restores their offline preferences.\r\n\r\nCurrent stable fallback while newer co-op changes are qualified. v1.0.34 and later are prereleases.\r\n"
    },
-   "relAt": 1797934577628
+   "relAt": 1798020065316
   },
   {
    "id": "mmx6",
@@ -881,7 +881,7 @@
     "date": "2026-10-03T19:24:14Z",
     "body": "# v1.2.0\r\n\r\nGame-code sprite and scrolling-background interpolation above 60 Hz, with stable HUD and current animation cells. Includes the current audited adaptive-widescreen renderer and object activation/retention bounds so visible scenery loads before entering the view. Keeps encounter and script-controller activation guards.\r\n\r\nEnable the frame-rate and widescreen enhancements in Mods. Native game timing remains unchanged. These are playable preview builds; full-game completion is not recertified.\r\n\r\nThis release provides a tested Windows x64 build. Select your own supported game disc in the launcher; no disc data, retail BIOS, or saves are included.\r\n\r\nIncludes 71 audited native overlay modules, the fallback compilation toolchain, and OpenBIOS with its MIT notice.\r\n\r\nValidation: production package launch checks, focused interpolation/widescreen/mod-catalog tests, ZIP integrity checks, and SHA-256 checksums. Source pins are recorded in BUILD_PROVENANCE.json and framework_pins.txt.\r\n\r\n"
    },
-   "relAt": 1797934578166
+   "relAt": 1798020065853
   },
   {
    "id": "b2",
@@ -937,7 +937,7 @@
      "https://cdn2.steamgriddb.com/logo/e2f23fb999a9402d878a0f5a1f62dbd6.png"
     ]
    },
-   "stars": 681,
+   "stars": 682,
    "rel": {
     "tag": "v0.3.5",
     "name": "B2recomp v0.3.5",
@@ -945,7 +945,7 @@
     "date": "2026-12-12T19:31:20Z",
     "body": "I'm sorry for being away from this project for two months! Here is **v0.3.5**. It also includes everything from v0.3.4, which was already pushed to the repository as code but never got a download.\r\n\r\nThere is still more to be done with this recomp. The main open points are listed under \"Still to do\" below.\r\n\r\nAs always, this download contains no game files: the game is built on your PC from your own dump.\r\n\r\nThis is the Windows version. For Linux and the Steam Deck there is a separate test release: [Linux Test 12](https://github.com/K0NL/B2recomp/releases/tag/linux-test-12).\r\n\r\n> **Opening an issue on GitHub:** it must be written **in English** and have **`b2recomp-report.zip` attached** (press **Report...** in the launcher). An issue opened without both will be closed promptly.\r\n\r\n## New\r\n\r\n- **Videos play at full speed and to their end.** The trailer on the title screen, the videos in the Gallery (under Cinematics) and the two videos in the end credits crawled at a few frames per second with stuttering sound, and at 120 fps they were also cut off after a quarter of their length. (From #65 by **animefreak93**.)\r\n- **The Switch's touch screen works from the keyboard.** Hold **G** and the game sees a finger at the mouse cursor, for example to tap the door in Chapter 1 for its cheat code. To see the cursor, turn the mouse camera off (**Keyboard and mouse...** in the launcher). The key does nothing while **Input** is set to the controller only. For another key, add a line such as `touch = T` under `[keyboard]` in `config\\controllers.ini`; `touch = none` turns it off, for example if you use G for something else. (From #79 by **SchneiderrBR**.)\r\n\r\n## Fixed\r\n\r\nThese two are the changes of v0.3.4:\r\n\r\n- **Freezes of 5 to 6 seconds while loading on PCs with only a few performance cores**, for example a handheld PC with 2 performance and 12 efficiency cores. B2recomp kept all of the game's threads on the performance cores of such CPUs, so two busy threads could take them both"
    },
-   "relAt": 1797934578738
+   "relAt": 1798020066469
   },
   {
    "id": "downpour",
@@ -956,7 +956,7 @@
    "match": "downpour\\s*recomp",
    "status": "",
    "note": "",
-   "stars": 386,
+   "stars": 385,
    "rel": {
     "tag": "v1.1.8",
     "name": "v1.1.8 - hotfix: Windows 10 / older Windows 11 boot failure (issue #29)",
@@ -964,7 +964,7 @@
     "date": "2026-09-02T22:18:50Z",
     "body": "## v1.1.8 — hotfix for \"Failed to get an adapter supporting Direct3D 12\" (issue #29)\n\n**v1.1.8 is v1.1.7 plus one fix.** If v1.1.7 starts fine for you, v1.1.8 changes nothing you can see; if it refused to start, this is the release you need.\n\n### 🩹 What was wrong\n\nThe v1.1.7 `downpour.exe` exported a DirectX **Agility SDK** requirement (`D3D12SDKVersion` / `D3D12SDKPath`) — a leftover from the retired native-render debugging work — but the package never shipped the Agility runtime (`D3D12\\D3D12Core.dll`). Windows 11 24H2 and newer ignore that because their inbox Direct3D 12 runtime is already recent enough, which is why the release tested clean on the build machine. On **Windows 10 and older Windows 11 builds** the loader insists on the missing file, every D3D12 device creation fails, and the game dies at boot with:\n\n```\n[error] [core] Failed to get an adapter supporting Direct3D 12 with the feature level of at least 11_0\n```\n\nv1.1.6 shipped without those exports and booted on the same machines.\n\n### ✅ What changed\n\n* `downpour.exe` no longer carries the Agility exports; release builds use the **system Direct3D 12 runtime again, exactly like v1.1.6**. The exports remain available for local debugging behind a build flag (`-DDPOUR_AGILITY_SDK=1`). Commit `4628c32`.\n* Version bumped to 1.1.8 in the launcher and the game title so the in-launcher update banner picks it up.\n* Everything from v1.1.7 (disc-image installer, no-AVX2 requirement, raw-input mouse rebuild, the nine upstream fixes, audio mix fixes, achievements on **F7**) is carried over unchanged — see the [v1.1.7 notes](https://github.com/LittleBitUA/DownpourRecomp/releases/tag/v1.1.7).\n\n### Auto-update\n\n* **From v1.1.7:** launch `PlayDownpour.exe`, click the pill banner. Done — `downpour.exe` is on the updater's copy list.\n* **From v1.1.6 or older:** same, plus the one-time manual step from the v1.1.7 notes: if the game complains that `amd_fidelityfx_dx12drel.dll` was not found, copy that file from this zip n"
    },
-   "relAt": 1797934579275
+   "relAt": 1798020067102
   },
   {
    "id": "project8",
@@ -983,7 +983,7 @@
     "date": "2026-12-18T16:04:55Z",
     "body": "Project8Native 1.0.1: Linux, Steam Deck, Windows and macOS.\r\n\r\nYou need your own copy of **Tony Hawk's Project 8 for Xbox 360** as a disc image (`.iso`) made from your disc. No game files are included.\r\n\r\n## Downloads\r\n\r\n| Platform | File |\r\n| --- | --- |\r\n| SteamOS | `Project8Native-1.0.1-linux-x86_64.AppImage` |\r\n| Linux | `Project8Native-1.0.1-linux-x86_64.tar.zst` (or the AppImage) |\r\n| Windows 10/11 | `Project8Native-1.0.1-windows-x86_64.zip` |\r\n| macOS 14+ (Apple Silicon) | `Project8Native-1.0.1-macos-arm64.zip` |\r\n\r\nSetup: [README](https://github.com/theokyr/Project8Native#readme). Known issues: [docs/KNOWN_ISSUES.md](https://github.com/theokyr/Project8Native/blob/main/docs/KNOWN_ISSUES.md).\r\n\r\n## Fixed\r\n\r\n- **Turf War** segment colouring (#26).\r\n\r\n## Updating from 1.0.0\r\n\r\n- **AppImage:** replace the file, or keep both side by side. Saves, settings and the disc copy are shared.\r\n- **`.tar.zst` Linux archive:** unpack and run `./install.sh` again (`./install.sh --rollback` returns to the previous version).\r\n- **Windows / macOS:** unpack into a new folder or over the old one.\r\n- The launcher will ask you to **Prepare graphics** once on first launch after updating.\r\n\r\nComing from v0.3 or a 1.0.0 beta: see the [1.0.0 release notes](https://github.com/theokyr/Project8Native/releases/tag/v1.0.0).\r\n\r\n`SHA256SUMS` lists the files' hashes.\r\n\r\nVirusTotal for the Windows .zip (1/63): https://www.virustotal.com/gui/file/da8df3a7880bcffe57a325af02b537df37cfa41b5f99f683b709fb7b3f3fcef4/detection\r\nThe one detection (Fortinet, W64/MALD2) is the same false positive as in 1.0.0-beta4 and 1.0.0, traced then to three of the runtime's DLLs (`rexfilesystem.dll`, `rexui-sdl3.dll`, `rexapu-sdl3.dll`). Those files are unchanged since, apart from their build timestamp.\r\n"
    },
-   "relAt": 1797934580281
+   "relAt": 1798020068221
   },
   {
    "id": "banjorecomp",
@@ -1044,7 +1044,7 @@
      "https://cdn2.steamgriddb.com/logo/df87ffde862c51041b80a91f5e1c1f71.png"
     ]
    },
-   "stars": 2173,
+   "stars": 2174,
    "rel": {
     "tag": "v1.0.2",
     "name": "v1.0.2",
@@ -1052,7 +1052,7 @@
     "date": "2026-07-31T19:43:17Z",
     "body": "> [!NOTE]\r\nWondering about your save data when upgrading? Don't worry! Your save data is stored separately to the game itself. You can overwrite your old version and your save data will still be there, completely intact, and will work on the new version.\r\n\r\n### Changelog\r\n- Collected Jinjos will be now be permanently saved when collected, just like Notes. A new option has been added to choose only saving Jinjos or Notes if desired. The new default behavior will be to save both Notes and Jinjos as present in the Xbox 360 version of the game. Special thanks to @wedarobi for their work on this major feature!\r\n- Fixed a major memory leak that would occur on MacOS by updating RT64. The game should now be significantly more stable on extended play sessions on Mac.\r\n- Fixed a build system issue for ARM devices that caused mods, especially total conversion mods, to crash during startup. This should finally make total conversion mods like Nostalgia 64 or Jiggies of Time playable in MacOS devices without requiring to use Rosetta as a workaround.\r\n- Fixed an issue where moving through complex levels with lots of particle effects in a very specific way can result in a crash if the game hasn't had time to defragment the heap.\r\n- Fixed an issue where the first person camera would be inverted vertically during the SNS Ice Key cutscene.\r\n- Fixed an issue where configuring the stick inversion for the flying controls would not affect the bee flight controls.\r\n- Fixed an issue where the analog camera's focus would stay on trees or poles instead of following Banjo after jumping off.\r\n- New functions and events usable by mods to interact with the note saving feature thanks to @bizzycola.\r\n- Minor UI, UX and build system fixes thanks to @zdodson21, @vanfanel, @Mascott106, @aleios and @BlueInterlude.\r\n\r\n> [!NOTE]  \r\n> **Intel GPU users:** Using outdated Intel drivers may cause the game to crash or cause graphical glitches. Please make sure your drivers are up-to-date before playing.\r\n>\r\n>"
    },
-   "relAt": 1797934580880
+   "relAt": 1798020068799
   },
   {
    "id": "banjo-tooie-scurvy-dog-port",
@@ -1106,7 +1106,7 @@
      "https://cdn2.steamgriddb.com/logo/77f8c9f92d35ba4fa73663055e802093.png",
      "https://cdn2.steamgriddb.com/logo/be031b3784c94a432c717237e7e0ed79.png",
      "https://cdn2.steamgriddb.com/logo/7671ea723b9c9ef5b4988d9091e0164f.png",
-     "https://cdn2.steamgriddb.com/logo/7ea64e099c6b7b0e6ace82f4e07eb3f6.png",
+     "https://cdn2.steamgriddb.com/logo/523d25adb78c966448be0f04213c3f70.png",
      "https://cdn2.steamgriddb.com/logo/87f66a8e58392d5d24e43ebe973f0c03.png",
      "https://cdn2.steamgriddb.com/logo/604b3c7cafdff80cb186630886d13bb1.png",
      "https://cdn2.steamgriddb.com/logo/06781582cbd7179eef4d03e3e72f3ede.png",
@@ -1121,7 +1121,7 @@
     "date": "2026-11-29T23:11:21Z",
     "body": "Alpha 5 of **Banjo-Tooie: Scurvy Dog Port** is available for Windows x64.\r\n\r\nDownload **BanjoTooieScurvyDogPort-Alpha5-Windows-x64.zip**, extract the whole folder, and run `BanjoTooieScurvyDogPort.exe`.\r\nYou need your own supported NTSC-U 1.0 `.z64` ROM. No ROM or extracted game assets are included. Players do not need WSL or developer build tools.\r\n\r\n### What changed\r\n\r\n- Game and rendering patches now use the ordinary guest C build, with native PC/runtime services and direct translated-code registration.\r\n- Camera/aspect handling, model and effect interpolation, particles/weather, map water, HUD/text and transitions have been revised.\r\n- Tooie's overlay movement, scheduling, VI timing and audio services have been updated.\r\n- Native Windows code-generation tools, current architecture/build documentation and F4 issue reports are included in the development workflow.\r\n\r\n### Validation and known issues\r\n\r\nThe owner playtested and accepted this exact player. All **75 current regression tests passed**. This is an alpha, not a claim of full-game or every-hardware coverage.\r\n\r\n- The warp menu can jitter while opening; this is deferred.\r\n- Backpack and tent-slope/Clockwork shadow issues remain documented.\r\n- Texture packs remain experimental and untested.\r\n- F4 writes an issue report. F6 is currently a 2x fast-forward hold. F3 diagnostics are not present; F5 and F7-F12 have no built-in utility action.\r\n\r\nFrontend improvements, readability work, shortcut cleanup and fresh-Windows reference setup are follow-up tracks.\r\n\r\n[Player guide](https://github.com/some-scurvy-dog/banjo-tooie-scurvy-dog-port/blob/v0.1.0-alpha.5/docs/PLAYER_GUIDE.md) · [Full release notes](https://github.com/some-scurvy-dog/banjo-tooie-scurvy-dog-port/blob/v0.1.0-alpha.5/docs/RELEASE_NOTES.md) · [Building from source](https://github.com/some-scurvy-dog/banjo-tooie-scurvy-dog-port/blob/v0.1.0-alpha.5/docs/BUILDING.md)\r\n\r\nSHA-256:\r\n```text\r\n715e773e69dec8a6ea8b4a78c9759c4f6ef88ea73581b899ee41e8aa52fd0620 "
    },
-   "relAt": 1797934581805
+   "relAt": 1798020069734
   },
   {
    "id": "blastcorps-recomp",
@@ -1163,7 +1163,7 @@
     "date": "2026-10-29T19:51:54Z",
     "body": "## What's Changed\r\n* fixes a bug where the rumble stays turned on on level change\r\n* rumble is only activated in-game\r\n* interpolation: wheels of the missile carrier now rotate properly\r\n\r\n**Full Changelog**: https://github.com/SlaveOfIDO/blastcorps-recomp/compare/1.1.0...1.1.1"
    },
-   "relAt": 1797934582341
+   "relAt": 1798020070329
   },
   {
    "id": "bm64recomp",
@@ -1216,7 +1216,7 @@
     "date": "2026-03-22T22:47:19Z",
     "body": "# Bomberman 64: Recompiled (v1.0.0)\r\n\r\nInitial public release of Bomberman 64: Recompiled. To play this recomp, you will need a dumped US ROM of Bomberman 64.\r\n\r\nKnown Issues:\r\n\r\n* Credits has some weird scissors clipping, I couldn't figure out what the issue is here and I couldn't be bothered to fix this last issue as it doesnt affect gameplay.\r\n* In the Custom Bomberman screen, sometimes there is a frame or two where the item name graphics are glitched. This could be a RT64 issue but I was unable to verify this.\r\n\r\nCredits:\r\n\r\n* Wiseguy (for N64 Recomp)\r\n* Dario (GBI troubleshooting)\r\n* Tigger (MacOS support fixes)\r\n* klorfmorf (Hudson process implementation in recomp)\r\n* worleydl (various fixes and troubleshooting)\r\n* Sonic Dreamcaster (various fixes and troubleshooting)\r\n* Bomberhackers discord (for BM64 hacking details)"
    },
-   "relAt": 1797934582916
+   "relAt": 1798020070993
   },
   {
    "id": "bmherorecomp",
@@ -1266,7 +1266,7 @@
     "date": "2026-05-03T20:48:20Z",
     "body": "# Bomberman Hero: Recompiled (v0.7.1) (stable beta)\r\n\r\nChanges:\r\n\r\n* Implement no interpolation for 1 frame for cutscenes and demos.\r\n* Tag teleporter objects to have no interpolation for 1 frame when the camera moves.\r\n\r\nCredits:\r\n\r\n* Wiseguy (for N64 Recomp)\r\n* Dario (GBI troubleshooting)\r\n* Bomberhackers discord (for BMHero hacking details)\r\n* Cyberlink420 (for custom SVG menu and icon graphics)\r\n* klorfmorf (various Skybox fixes)"
    },
-   "relAt": 1797934583738
+   "relAt": 1798020071819
   },
   {
    "id": "conkerbfdreloaded",
@@ -1327,7 +1327,7 @@
      "https://cdn2.steamgriddb.com/logo/88e7e9df1048377d7d9b701ea876d6c1.png"
     ]
    },
-   "stars": 227,
+   "stars": 228,
    "rel": {
     "tag": "v1.4.8",
     "name": "Conker's Bad Fur Day: Reloaded 1.4.8",
@@ -1335,7 +1335,7 @@
     "date": "2026-12-03T10:44:23Z",
     "body": "## Conker's Bad Fur Day: Reloaded 1.4.8\n\nLocal multiplayer: every player turns their own camera.\n\n### Downloads\n\n- **Windows:** `ConkerBFDReloaded-v1.4.8-Windows.zip`. Unzip it and run `ConkerBFDReloaded.exe`.\n- **Linux (experimental):** `ConkerBFDReloaded-v1.4.8-Linux.tar.gz`. Extract it and run\n  `./ConkerBFDReloaded`. Needs glibc 2.35+ (Ubuntu 22.04 or newer and similar), Vulkan, SDL2,\n  GTK 3 and FreeType.\n- **HD Icons texture pack (optional):** `ConkerBFDReloaded-HD-Icons-v1.3.3.rtz` (same as before).\n  Textures by [GameBeast92](https://github.com/GameBeast92/Conker-s-Bad-Fur-Day-4k-Ultimate-Texture-Pack),\n  modified, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).\n- **HD Icons (French) texture pack (optional, for the French translation):**\n  `ConkerBFDReloaded-HD-Icons-French-v1.3.5.rtz` (same as before).\n\nYou need your own US ROM of the game. Your saves and settings carry over.\n\n### Fixes\n\n- **Local multiplayer: each player's free camera turns with their own right stick,** instead of players 2 to 4\n  moving player 1's camera (#45). Thanks to pumpkpking43 for the fix!\n\n### Contributions welcome\n\nWant to help? See [CONTRIBUTING.md](https://github.com/DahSidiAbdallah/ConkerBFDReloaded/blob/main/CONTRIBUTING.md)\nand the issues labelled **help wanted** or **good first issue**.\n\n### Experimental\n\n- The multiplayer camera was checked in single player only (the test setup has no second controller): please\n  tell us how it goes with two or more players.\n- Linux is tested on Windows and in a Linux test setup, not on a real Linux PC or a Steam Deck yet.\n- Still from before: Photo Mode is experimental, Move While Shooting is the shotgun only, Ledge Grab can\n  sometimes catch an edge that isn't really a ledge, the German translation is tested with the intro and\n  the speech bubbles, the Russian one is recognised but untested, and the HD Icons (French) pack is\n  incomplete.\n\nIf anything's off, please open an issue with what you were doing and a screenshot "
    },
-   "relAt": 1797934584361
+   "relAt": 1798020072383
   },
   {
    "id": "donkey-kong-64-recompiled",
@@ -1396,7 +1396,7 @@
      "https://cdn2.steamgriddb.com/logo/9e2cefb51b12b8719796ad6fe2219a7b.png"
     ]
    },
-   "stars": 616,
+   "stars": 617,
    "rel": {
     "tag": "v1.0.3",
     "name": "DK64 Rekongpiled 1.0.3",
@@ -1404,7 +1404,7 @@
     "date": "2026-09-30T00:21:10Z",
     "body": "> [!NOTE]\r\n> Wondering about your save data when upgrading? Don't worry! Your save data is stored separately to the game itself. You can overwrite your old version and your save data will still be there, completely intact, and will work on the new version.\r\n\r\n## Changelog\r\n- Removed B Locker from extended draw distances, fixing a bug with being able to shoot the coconut switch in Hideout Helm lobby on higher draw distances\r\n- Fixed a minor bug with sprite interpolation fixes where the matrix tag index of the sprite would overflow into unintended bounds\r\n- Separated out options for gyro & mouse inversion. As such, you can now independently control which of these are inverted ( #73 )( #79 )\r\n  - This now also impacts the controls of the cannon game in Gloomy Galleon\r\n- Changed how the reduced lightning setting works ( #63 )( #89 )\r\n  - Instead of reducing how intense a lightning strike is, instead it now reduces how frequently the flashes take place\r\n  - This should remedy any remaining issues with this setting. As always though, there's about 500 different ways that DK64 can produce a lightning flash, so if we missed one, please let us know via a GitHub issue\r\n- Fixed a bug where the player is visible during some segments of intro story with extended draw distance ( #72 )\r\n- Fixed a bug where some sprites, most notably balloons (only when you're the correct kong for that balloon) would not get draw distance extended\r\n- Disabled analog camera controls in maze minigames ( #90 )\r\n- Fixed a bug where the gold tower in Gloomy galleon would show sparkles past the intended range\r\n  - This was shown via drawn distance increases, but actually was a vanilla bug where these particles don't get z-indexed in the vanilla game\r\n- Fixed a bug where some objects would disappear in Aztec during the sandstorm at high draw distances\r\n\r\n## Changed functions that were in 1.0.2\r\nCheck these if you're using `RECOMP_FORCE_PATCH` in your mods\r\n- `func_global_asm_806EA628`\r\n- `func_global_asm_"
    },
-   "relAt": 1797934584858
+   "relAt": 1798020072976
   },
   {
    "id": "drmario64-recomp-plus",
@@ -1457,7 +1457,7 @@
     "date": "2025-12-18T04:36:00Z",
     "body": "**Dr. Mario 64 Recomp v1.0.0**\r\n\r\nA modernized Dr. Mario 64 recomp build with upgraded visuals, smoother motion, and quality-of-life improvements.\r\n\r\n**Highlights**\r\n\r\n- Custom icon set (red and blue capsule)\r\n- Main menu updated with default Recomp64 settings applied\r\n- Pills now render on the GPU instead of the CPU\r\n- Interpolation support for 60+ FPS\r\n- 4-player controller support\r\n- CRT effects\r\n\r\n**Requirements**\r\n- Dr. Mario 64 (US) ROM\r\n- 3 competitive friends\r\n"
    },
-   "relAt": 1797934585386
+   "relAt": 1798020073542
   },
   {
    "id": "dnzhrecomp",
@@ -1513,7 +1513,7 @@
     "date": "2025-11-01T22:11:40Z",
     "body": "Changelog:\r\n- Implemented controller pak (game can be saved now).\r\n\r\nPlayable, 30 FPS on 60 hz screens, 60 FPS on 120hz screens, 120 FPS on 240hz screens and so on....\r\nWidescreen still needs to be handled\r\nInterpolation still needs to be handled\r\nWe're forcing only one framebuffer to avoid the bug."
    },
-   "relAt": 1797934585908
+   "relAt": 1798020074165
   },
   {
    "id": "harvestmoon64recomp",
@@ -1561,7 +1561,7 @@
     "date": "2026-09-25T21:17:14Z",
     "body": "# Changelog\r\n## Fixes\r\n- The map is now properly interpolated to fix the grass lag\r\n\r\n## Additions\r\n- Added sound slider for music and ambience\r\n \r\n> [!NOTE]\r\n> Wondering about your save data when upgrading? Don't worry! Your save data is stored separately to the game itself. You can overwrite your old version and your save data will still be there, completely intact, and will work on the new version.\r\n\r\n> [!TIP]\r\n> You can find mods for this recomp at the [Thunderstore Page](https://thunderstore.io/c/harvest-moon-64-recompiled)\r\n\r\n> [!TIP]\r\n> Also, if you have a .sra save, you can use the save converter Python script below to convert it to the recomp save. Information on where save files are stored is [here](https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp#where-is-the-savefile-stored)\r\n>\r\n> Tool syntax: `python hm64_recomp_save_converter.py \"save.sra\"`\r\n\r\n> [!IMPORTANT]\r\n> Please don't refrain from contacting me on the N64Recomp Discord @SrBananaMan or creating an issue on this repo if you come across any glitches or crashes. Also, remember to frequently check for updates, as the bug you are facing could potentially be patched already.\r\n"
    },
-   "relAt": 1797934586525
+   "relAt": 1798020074723
   },
   {
    "id": "mariokart64recomp",
@@ -1630,7 +1630,7 @@
     "date": "2026-02-13T17:30:04Z",
     "body": "> [!WARNING]\r\n> If your antivirus software flags the game, it is a false positive. Builds downloaded from this page are always going to be safe.\r\n\r\n### Changelog\r\n- Reduced glitches related to Matrix Interpolation.\r\n- Fixed a performance issue in Kalimari Desert caused by incorrect usage of decals from the train.\r\n- The game will now adjust the HUD's aspect ratio according to the option picked in the options menu.\r\n- Eliminated flickering caused by interpolation during camera cuts.\r\n- Controller Pak support, now you can save your ghosts!\r\n- Audio channel swap has been fixed.\r\n\r\n### Modding & HD Texture Pack support\r\n- Mod support! Check out the [modding template](https://github.com/sonicdcer/MK64RecompModTemplate).\r\n- Compatible with [MK Reloaded](https://evilgames.eu/texture-packs/mk64-reloaded.htm#rt64) (HD Texture Pack). Thanks to @GhostlyDark for the help!\r\n  - To install the texture pack, go [here](https://evilgames.eu/texture-packs/mk64-reloaded.htm#rt64) and click the **RTZ** button under **Recomp** (the golden cup) to download it. \r\n  - Install the texture pack by launching the game, going into the mods menu and dropping the file on top of the game window or using the **Install Mods** button.\r\n\r\n> [!NOTE]\r\n> Support for configuring multiple controller ports is currently in development for N64 Recompilations. For that reason, only Single Player modes are available at the moment. Multiplayer modes will be accessible once the UI for multiple controllers is finished.\r\n\r\n> [!NOTE]  \r\n> **Intel GPU users:** Using outdated Intel drivers may cause the game to crash or cause graphical glitches. Please make sure your drivers are up-to-date before playing.\r\n>\r\n> [Intel HD 11th+ Gen/Intel Arc/Iris Xe](https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html)\r\n> [Intel HD 7th-10th Gen](https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)\r\n> [Intel HD 6th Gen](https://www.intel.c"
    },
-   "relAt": 1797934587022
+   "relAt": 1798020075257
   },
   {
    "id": "mario-party-recomp",
@@ -1686,15 +1686,15 @@
      "https://cdn2.steamgriddb.com/logo/1eb2b3aeff88895ee55931f20b8d9e54.png"
     ]
    },
-   "stars": 55,
+   "stars": 56,
    "rel": {
-    "tag": "v0.2.105",
-    "name": "Mario Party: Recompiled v0.2.105",
-    "url": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.105",
-    "date": "2026-12-22T08:27:17Z",
-    "body": "In online play, the game's clock and its extra memory, which this build's own code keeps, are now checked between players' computers with the rest of the game, and mended with it when they part. The game itself looks and plays as before. Like v0.2.104 it contains no game data: you need your own ROM of the USA release (a big-endian `.z64` of 32 MiB, SHA-1 `1159bd56730094bfc71be30113e1cfc8bacf34f3`). Other regions are not supported.\r\n\r\n> **Made with AI.** Almost all of the code was written by AI agents (Claude), directed and play-tested by a person.\r\n\r\n**Windows:** unzip `MarioPartyRecompiled-v0.2.105-windows-x64.zip` and run `MarioPartyRecompiled.exe` from that folder (it needs a recent Visual C++ 2015-2022 redistributable, x64). **Linux (x86-64):** extract `MarioPartyRecompiled-v0.2.105-linux-x64.tar.gz` and run `MarioPartyRecompiled` in that folder (glibc 2.35 or newer, a Vulkan driver, GTK 3 and FreeType; it brings its own SDL2). Pick your ROM with **Load ROM**, then **Start Game**: the ROM is stored, so the next start goes straight to the game.\r\n\r\n**Changed:**\r\n\r\n- **Online play keeps more of the game in step**: the game's clock (what times a sound's repeat, a banner's slide and a blink) and the extra memory a long party can need were kept apart from the rest of the game, where online play's check never looked and a repair never reached. Both now sit with the game's own memory, so a difference in them is found and mended like any other, as in Mario Party 3.\r\n\r\n**Not checked yet:** rumble on a physical pad. Reports are welcome on the [issues page](https://github.com/n64hub/mario-party-recomp/issues).\r\n\r\nThe [README](https://github.com/n64hub/mario-party-recomp#readme) has what works and how to build it yourself. The same game also plays in a browser, with your ROM, at [n64hub.com](https://n64hub.com/#mario-party).\r\n"
+    "tag": "v0.2.110",
+    "name": "Mario Party: Recompiled v0.2.110",
+    "url": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.110",
+    "date": "2026-12-23T09:13:35Z",
+    "body": "Tug o' War's sun shrinks smoothly. Like v0.2.109 it contains no game data: you need your own ROM of the USA release (a big-endian `.z64` of 32 MiB, SHA-1 `1159bd56730094bfc71be30113e1cfc8bacf34f3`). Other regions are not supported.\r\n\r\n> **Made with AI.** Almost all of the code was written by AI agents (Claude), directed and play-tested by a person.\r\n\r\n**Windows:** unzip `MarioPartyRecompiled-v0.2.110-windows-x64.zip` and run `MarioPartyRecompiled.exe` from that folder (it needs a recent Visual C++ 2015-2022 redistributable, x64). **Linux (x86-64):** extract `MarioPartyRecompiled-v0.2.110-linux-x64.tar.gz` and run `MarioPartyRecompiled` in that folder (glibc 2.35 or newer, a Vulkan driver, GTK 3 and FreeType; it brings its own SDL2). Pick your ROM with **Load ROM**, then **Start Game**: the ROM is stored, so the next start goes straight to the game.\r\n\r\n**Fixed:**\r\n\r\n- **Tug o' War's sun shrinks without shaking**: as the intro's camera pulls back, at a high frame rate the sun's edge jumped past its place and slid back, over and over. It now stays where the game puts it.\r\n- **Quitting an online match no longer crashes** (online play is still for testers, with `MPNET_ONLINE=1` set): leaving while the game waited for the other players could crash it.\r\n\r\n**Not checked yet:** rumble on a physical pad. Reports are welcome on the [issues page](https://github.com/n64hub/mario-party-recomp/issues).\r\n\r\nThe [README](https://github.com/n64hub/mario-party-recomp#readme) has what works and how to build it yourself. The same game also plays in a browser, with your ROM, at [n64hub.com](https://n64hub.com/#mario-party).\r\n"
    },
-   "relAt": 1797934587554
+   "relAt": 1798020075852
   },
   {
    "id": "ogre-battle-64-recomp",
@@ -1731,7 +1731,7 @@
      "https://cdn2.steamgriddb.com/logo/519471698360d710b3b48cc0bb81bf8c.png"
     ]
    },
-   "stars": 105,
+   "stars": 107,
    "rel": {
     "tag": "v0.10.0",
     "name": "v0.10.0",
@@ -1739,7 +1739,7 @@
     "date": "2026-12-19T22:22:58Z",
     "body": "- 100% static code recompilation coverage (all 35 streamed bank units)\r\n- audio overhaul: fix inverted L/R stereo channels (native and browser), fix SP audio-task completion race, add buffered output stage with gentle rate control and gap fades, and opt out of Windows 11 timer throttling when minimized or covered (thanks @OmegaSyrus)\r\n- fix intermittent RT64 boot crash (framebuffer height over-read) and TMEM row-skip bug (thanks @OmegaSyrus)\r\n- fix Metal ubershader green sprite border, render title-screen fog natively, and fix I4/I8 credits tile-load artifacts\r\n- add Refresh Rate display setting (`ORIGINAL`, `60 HZ`, `DISPLAY` / `OGRE_REFRESH_RATE`) for 60+ FPS RT64 frame interpolation\r\n- add opt-in Always on Top display setting (`always_on_top` / `OGRE_ALWAYS_ON_TOP`) with Win32 Esc overlay ordering\r\n- pace held-button menu and cursor repeat in real time at any game speed (thanks @OmegaSyrus)\r\n- keep 2D cutscenes 4:3 when Widescreen is enabled (mission-only expand) and fix browser widescreen UI box scaling\r\n- render the speed badge directly inside the RT64 present pass\r\n- modding and HD packs: wire RT64 HD texture pack loading, run bundled code mods in the browser build, support streamed bank-function hooks, export 1,292 base functions, and add the OB64 Modding SDK header (`mods/include/ogre64.h`)\r\n\r\nNative builds of the port for the platforms below.\r\n\r\n**These packages contain no game data.** You must supply your own\r\nOgre Battle 64 (USA, Rev A) ROM dump; the app asks for it on first\r\nlaunch (\"Click to load your ROM\") and stores it beside itself after\r\nvalidating it by hash. Saves are written to `saves/` next to the\r\nexecutable.\r\n\r\nSee the README inside each archive, and the repository README for\r\nbuild instructions and the full list of environment options."
    },
-   "relAt": 1797934588048
+   "relAt": 1798020076461
   },
   {
    "id": "birdman64",
@@ -1760,6 +1760,7 @@
     "icons": [
      "https://cdn2.steamgriddb.com/grid/b80f3444a28cf2622ea30e0680867222.png",
      "https://cdn2.steamgriddb.com/grid/be276ed706ba2317eb774c1d78bec694.jpg",
+     "https://cdn2.steamgriddb.com/grid/e1befe12511ec1ca8570d47bc2a3d576.png",
      "https://cdn2.steamgriddb.com/grid/c8c9e7560aa7618e6301a7c7d70fc5d4.png",
      "https://cdn2.steamgriddb.com/grid/ed06e7a62bb55904efd9e37e8382d7ec.png",
      "https://cdn2.steamgriddb.com/grid/35bc2357725db37ac861c43ac2a30c62.png",
@@ -1785,7 +1786,7 @@
     "date": "2026-10-21T10:30:45Z",
     "body": "## What's new in 1.5.1\n\nAndroid controller fix: **sticks, analog triggers and d-pads now work**, including\nthe built-in controls of handhelds (Retroid Pocket, AYN and similar).\n\n### Changed\n\n- iOS: the project no longer provides ready-made test builds. Build the app\n  yourself in a private copy of the repository (free, no Mac needed) or on a\n  Mac; the README's iPhone section has the steps.\n\n### Fixed\n\n- Android: the analog sticks, analog triggers and hat-style d-pads of\n  controllers now work, including the built-in controls of Android handhelds.\n  Before, only the buttons were read, so you couldn't steer, and Z (on LT by\n  default) never fired. The triggers and d-pad can also be picked when rebinding.\n- Android: Settings › Controls no longer says \"No controller connected\" while\n  a controller works. It now names the controllers your phone or handheld\n  reports and shows the last button you pressed, so you can test your\n  controller there. The Switch 2 Bluetooth option is hidden on Android, where\n  it never worked.\n\n**Windows:** download `Birdman64-windows-x64.zip`. **Linux:** download the `.AppImage`.\n\n**Android (experimental):** sideload `Birdman64-android-arm64.apk` (64-bit phones,\nAndroid 8+) and start it. The first launch builds the game on the phone (internet\nneeded once, about 240 MB installed), then tap **Choose a game file** and pick your\nROM. Prefer copying the file yourself? `Android/data/app.birdman64/files/rom/`\nstill works too. Later APKs install over it and keep your saves.\n\n**iPhone / iPad (test builds):** not attached here and no ready-made\ndownload: you build the app yourself (free, no Mac needed) and sideload it\nwith your own Apple ID (with [iLoader](https://iloader.app), recommended);\nthe [iOS testing guide](https://github.com/NoahVl/Birdman64/pull/14) has the\nsteps. Feedback is very welcome.\n\nYou need your own Pilotwings 64 (US) ROM.\n\n## Quick start\n\n1. Extract the zip and run `Birdman64.exe` from the extracted folder (Linux:\n   make the AppIma"
    },
-   "relAt": 1797934588610
+   "relAt": 1798020077045
   },
   {
    "id": "pilotwings-64-recomp",
@@ -1806,6 +1807,7 @@
     "icons": [
      "https://cdn2.steamgriddb.com/grid/b80f3444a28cf2622ea30e0680867222.png",
      "https://cdn2.steamgriddb.com/grid/be276ed706ba2317eb774c1d78bec694.jpg",
+     "https://cdn2.steamgriddb.com/grid/e1befe12511ec1ca8570d47bc2a3d576.png",
      "https://cdn2.steamgriddb.com/grid/c8c9e7560aa7618e6301a7c7d70fc5d4.png",
      "https://cdn2.steamgriddb.com/grid/ed06e7a62bb55904efd9e37e8382d7ec.png",
      "https://cdn2.steamgriddb.com/grid/35bc2357725db37ac861c43ac2a30c62.png",
@@ -1831,7 +1833,7 @@
     "date": "2026-09-17T17:14:55Z",
     "body": "Hotfix release. You need your own dump of Pilotwings 64 (USA). No game data is included.\n\n## Fixed\n\n- The photo album in widescreen: each photo was drawn about twice the size of its slot, overlapping the others\n\n## Known bugs\n\n- Changing the aspect ratio while the photo album is open blanks it until the album is reopened\n- At low game frame rates, fast camera turns interpolate very slightly off (the camera is part of every object's matrix)\n- Cannonball's aiming HUD stays centred instead of moving to the screen edges\n\n## Not tested\n\n- Interpolation on a real 120 Hz or faster display\n- Linux on real hardware with a GPU (built and packaged under WSL2)\n- macOS (not supported)\n"
    },
-   "relAt": 1797934589146
+   "relAt": 1798020077584
   },
   {
    "id": "quest64-recomp",
@@ -1877,7 +1879,7 @@
     "date": "2026-01-11T23:08:21Z",
     "body": "Initial release, very bare-bones. General notes/issues/etc:\r\n- Interpolation is not perfect, but mostly fine at 60hz (Brian's hair flickers when running)\r\n- Widescreen is also not perfect but mostly fine\r\n- Pressing F1 allows for changing a bunch of the settings"
    },
-   "relAt": 1797934589672
+   "relAt": 1798020078179
   },
   {
    "id": "roadrash64recompiled",
@@ -1909,7 +1911,7 @@
      "https://cdn2.steamgriddb.com/logo/4b157ec55e41cbff18f668b0f7b232ac.png"
     ]
    },
-   "stars": 114,
+   "stars": 115,
    "rel": {
     "tag": "v1.5.2",
     "name": "Road Rash 64 Recompiled v1.5.2",
@@ -1917,7 +1919,7 @@
     "date": "2026-12-21T00:26:10Z",
     "body": "# Road Rash 64 Recompiled 1.5.2\n\n- Fixed a crash when selecting Big Game Co-op during an active online session. Offline A and Start still open co-op normally. This addresses a reproduced path to the failure in [#51](https://github.com/linkssy2/RoadRash64Recompiled/issues/51).\n- The game now rejects invalid mode changes before leaving the current screen. If a loading destination is invalid, it can recover to the main menu.\n- Added Apple Silicon build support from [ClickClick5's PR #47](https://github.com/linkssy2/RoadRash64Recompiled/pull/47), including an optional MK64 importer. The source package includes the macOS build guide. No Mac binary is included.\n\nUse the **Win64** ZIP on Windows x64 or the **Linux-Experimental** ZIP on Linux x64. The source ZIP is for compiling the game. Existing Extreme Traffic settings and network protocol 72 are unchanged.\n\nSupply your own Road Rash 64 USA v1.0 ROM. Optional MK64 conversion requires your own supported Mario Kart 64 USA ROM. The downloads exclude ROMs, converted courses and save files.\n"
    },
-   "relAt": 1797934590138
+   "relAt": 1798020078775
   },
   {
    "id": "rush2recompiled",
@@ -1937,6 +1939,7 @@
     "logo": "https://cdn2.steamgriddb.com/logo/b3bf78811f4ad73487e119abc6eeeee3.png",
     "icons": [
      "https://cdn2.steamgriddb.com/grid/f125da05254e061e4f0669fe9708952e.png",
+     "https://cdn2.steamgriddb.com/grid/77a095cbd5138dfa99c74f10658fc192.png",
      "https://cdn2.steamgriddb.com/icon/4ad0e28e42a0111151d4336455c3d6a8.png",
      "https://cdn2.steamgriddb.com/icon/02c1f06978b821b2996ec257932f2947.png"
     ],
@@ -1958,7 +1961,7 @@
     "date": "2026-12-11T21:39:46Z",
     "body": "Windows: unzip anywhere and run `Rush2Recompiled.exe`. Linux: make the `.AppImage` executable and run it. macOS (the `.dmg` is added about 20 minutes after the release): drag the app to Applications and open it; when macOS says it can't verify it, click Open Anyway in System Settings > Privacy & Security. You'll need your own Rush 2: Extreme Racing USA ROM.\n\n## Changes\n\n- Merge pull request #99 from DarKZoNe482/feature/iOS_Support: native iPhone and iPad support\n- feat(ios): native iPhone and iPad build\n"
    },
-   "relAt": 1797934590718
+   "relAt": 1798020079344
   },
   {
    "id": "snprecomp",
@@ -2001,7 +2004,7 @@
      "https://cdn2.steamgriddb.com/logo/16d3f097e0d74aa1b35505bc16e33473.png"
     ]
    },
-   "stars": 115,
+   "stars": 116,
    "rel": {
     "tag": "0.2.13",
     "name": "0.2.13",
@@ -2009,7 +2012,7 @@
     "date": "2026-12-11T00:49:52Z",
     "body": "### Added\r\n- **About** on the launcher: the version, the credits, and a link to the author's GitHub page.\r\n\r\n### Changed\r\n- The README's feature list covers the newer features (Second Player, Roll buttons, Restart, portable mode, command line), and the credits name the menus' font.\r\n\r\n### Fixed\r\n- Linux: after Restart, the game showed up as \"exe\" instead of SnPRecompiled in task managers and `pkill`."
    },
-   "relAt": 1797934591217
+   "relAt": 1798020079953
   },
   {
    "id": "snowboardkids2-recomp",
@@ -2054,7 +2057,7 @@
     "date": "2026-10-17T21:17:34Z",
     "body": "<img width=\"400\" height=\"535\" alt=\"logo\" src=\"https://github.com/user-attachments/assets/dbc71dc9-b82c-4c22-8442-abaf9c0f5bff\" />\r\n\r\nSnowboard Kids 2 now supports local multiplayer:\r\n* 1-4 player split screen\r\n* Player HUDs expanded to take advantage of widescreen displays\r\n* Uncapped FPS (previously limited in multiplayer)\r\n* Horizontal and vertical split screen support for 2-player races\r\n\r\nIn addition to multiplayer this release adds several new minor features:\r\n* HUD layout can be configured. Options are 4:3, 16:9 (default) and expanded (as wide as possible).\r\n* Board select background now supports widescreen\r\n* Rumble pak prompts are now skipped automatically\r\n* Several changes aimed at making texture mods easier to make (PNG dumps, developer mode accessible from the graphics menu, etc). More on this to follow!\r\n* Improved logo by jellsoup\r\n* A number of new mods including: Quick Start ⏩, Randomiser 🎲 and Nepo Kids 💰\r\n \r\nIt also addresses several reported bugs:\r\n* #47 Controls can't be unset\r\n* #45 Default volume too loud\r\n* #44 Volume controls do not work\r\n* #71 Player select icons are partially clipped\r\n* #39 Pictures in the end credits seem to flicker\r\n* #36 Force nearest filtering on level select titles\r\n\r\nSome internal cleanups: #24, #25, #28 and #29 \r\n\r\nAnd several bugs identified in the first and second alphas: #66, #67, #68, #65, #70, #69, #72 and #73."
    },
-   "relAt": 1797934591744
+   "relAt": 1798020080521
   },
   {
    "id": "starfox64recomp",
@@ -2120,7 +2123,7 @@
     "date": "2025-12-30T04:13:00Z",
     "body": "Starfox 64: Recompiled is finally here!\r\n\r\nThis release includes a development mod featuring level select, cheats as well as other debugging options for those who enjoy experimenting and tinkering with the game. Be sure to install it using the mods menu or just dragging the zip into the window!\r\n\r\nEnjoy!\r\n\r\nChangelog:\r\n* Interpolate Gral. Pepper TV frame during briefing.\r\n* Better camera interpolation.\r\n* Reset Ending 4/3 borders state after playing the ending phase.\r\n* Sync Andross Escape cutscene to N64 hardware timings.\r\n* Sync Enter Warpzone cutscene to N64 hardware timings."
    },
-   "relAt": 1797934592313
+   "relAt": 1798020081020
   },
   {
    "id": "sote-recomp",
@@ -2183,7 +2186,7 @@
     "date": "2026-12-16T14:46:57Z",
     "body": "# Shadows of the Empire Recompiled 0.9.10\r\n\r\n**Original Xbox joins Windows and experimental Linux x86-64.** All three downloads require your own big-endian USA revision 1.2 (Rev 2) ROM named `sote.us.v1.2.z64`. Keep your saves, settings, custom textures and optional PC media when updating.\r\n\r\n## Choose your download\r\n\r\n| Platform | Archive | Getting started |\r\n| --- | --- | --- |\r\n| Windows x64 | `SotE-Recomp-0.9.10.zip` | Extract the ZIP, put your ROM beside `Shadows of the Empire.exe` and run it. |\r\n| Linux x86-64 (experimental) | `SotE-Recomp-0.9.10-linux-x86_64.tar.gz` | Extract on a Linux filesystem, place your ROM beside `Play.sh` and run `./Play.sh`. Requires Vulkan, glibc 2.43+ and GLIBCXX 3.4.32+. |\r\n| Original Xbox (experimental) | `SotE-Recomp-0.9.10-original-xbox.zip` | Extract on Windows and run `SotE-Xbox-Prep.exe`. Transfer the prepared folder to an Xbox that can run homebrew. |\r\n\r\nEach archive has a matching SHA-256 checksum. The ROM and optional PC movies, voices and music are not included.\r\n\r\n## Original Xbox\r\n\r\n1. In the prep tool, select the included `default.xbe`, your ROM and a destination without an existing `SotE` folder. Leave desktop textures blank to use the included Xbox texture bundle.\r\n2. To add your PC media, select the `Sdata` folder containing SAN movies, WAV voices or the `MUSIC` folder with Ogg Vorbis tracks. Select **PC** under **Options → Cutscenes** for the movies.\r\n3. Copy the resulting `SotE` folder to your console and launch `default.xbe`. For manual installation, keep the XBE, named ROM and entire `hdtextures` folder together. Optional `Sdata` goes alongside them.\r\n\r\nPress **LT + RT + Back + Black** together to return to the dashboard.\r\n\r\n- Improved retail boot, dashboard icons, startup skipping and the transition from save selection to level selection.\r\n- Reduced sound effect delay and fixed HD music falling back to the original track at a loop boundary. Echo Base completed four HD loops in a five-minute retail Xbox test.\r\n"
    },
-   "relAt": 1797934592841
+   "relAt": 1798020081614
   },
   {
    "id": "wave-race-64-recomp",
@@ -2243,7 +2246,7 @@
     "date": "2026-09-14T10:02:23Z",
     "body": "# Wave Race 64: Recompiled 1.0.2\n\n* Fixed some UI issues\n* Improved HUD debug menu\n\nYou need your own dump of **Wave Race 64 (USA) (Rev A)**. Windows: unzip and run\n`WaveRace64Recomp.exe`. Linux: extract and run `./WaveRace64Recomp.sh`.\n"
    },
-   "relAt": 1797934593367
+   "relAt": 1798020082333
   },
   {
    "id": "cvlod-recomp",
@@ -2297,7 +2300,7 @@
     "date": "2026-10-23T15:17:26Z",
     "body": "- Changing the audio driver under Settings > Sound now takes effect right away, without restarting.\n- Known issue: this build still shows 0.2.28 as its version in Settings."
    },
-   "relAt": 1797934593927
+   "relAt": 1798020082914
   },
   {
    "id": "apeescaperecomp",
@@ -2363,7 +2366,7 @@
     "date": "2026-11-22T02:49:20Z",
     "body": "Ape Escape v0.5.11 completes the shared release-packaging migration for Windows and Linux, with public and playtest downloads built from the same title and engine source.\n\nBoth channels keep experimental netplay disabled. Fresh settings use OpenGL and Fit to screen. Input Recording is available in Mods, starts on and remembers a saved Off choice; the optional on-screen diagnostics stay off by default.\n\nThe AppImage preserves its existing writable data folder and player settings. Downloads include OpenBIOS and require your own supported USA disc. CD Speed, Fast Loading, disc data and player saves/settings are excluded. Native memory cards are preserved; save states are specific to their game build.\n"
    },
-   "relAt": 1797934594416
+   "relAt": 1798020083440
   },
   {
    "id": "medievilrecomp",
@@ -2425,7 +2428,7 @@
     "date": "2026-11-14T20:03:16Z",
     "body": "# v1.0.0\r\nWe produly present the first \"final\" version of a BlackLabelHQ recomp!, this includes various fixes that bring the game to a standard we fell confortable to label as 1.0! a lot of work was put into this, i hope you enjoy!\r\n\r\nheads up: the settings system was rewritten, so your settings from previous versions are reset to the defaults\r\n\r\n# Changes\r\n- added camera control on the right analog stick\r\n- fixed analog handling\r\n- added support for slang/libretro shader presets through ShaderMod\r\n- added the Mod Hub (Mods > Explore Mod Hub) to browse and install mods, asset packs, and shaders, including the \"dans-curse\" shader\r\n- added an in-game Asset Pack Editor to create and edit packs\r\n- improved interpolation\r\n- fixed transitions in widescreen\r\n- fixed a one frame flicker at the start of fades when the draw distance is increased\r\n- fixed a crash when leaving a level\r\n- fixed a crash with high draw distance\r\n- fixed skipped FMVs showing garbage until the next scene\r\n- fixed fmvs auto-skipping\r\n- fixed slightly incorrect position on audio playback\r\n- added true 24bit color option\r\n- added option to control the display of the dithering\r\n- improved stability overhaul\r\n- removed Mr. Apple's evil cousin: Mr. BadApple (Edit by Derp, thank heavens I noticed before Flaffy pushed this out - I snuck him back in so the changes to remove him were reverted, don't tell Flaffy, he still thinks Mr. BadApple isn't in the game lol)\r\n\r\n## v1.0.1\r\n- fixed a problem with file picker on windows\r\n\r\n## v1.0.2\r\n- fixed a problem with file picker on wayland caused by the fix for windows (bruh)\r\n- added autohide for top bar\r\n- added autohide mouse after 5 seconds\r\n- fixed a problem where when entering a level with FMV the asset pack would not properly load\r\n\r\n## v1.0.3\r\n- fixed a problem with audio replace handling\r\n- fixed a problem with vram gpu write bbox count being wrong which causes the asset pack to get some textures incorrectly\r\n- added option to disable camera colision on orbit"
    },
-   "relAt": 1797934594915
+   "relAt": 1798020084049
   },
   {
    "id": "medievil-recomp",
@@ -2487,7 +2490,7 @@
     "date": "2026-12-21T03:45:38Z",
     "body": "**Full Changelog**: https://github.com/alexbeavs-ps1-ports/medievil-recomp/compare/v0.1.6...v0.1.7"
    },
-   "relAt": 1797934595451
+   "relAt": 1798020084703
   },
   {
    "id": "twistedmetal1234recomp",
@@ -2541,7 +2544,7 @@
     "date": "2026-11-13T07:01:23Z",
     "body": "Twisted Metal, Twisted Metal 2, Twisted Metal III and Twisted Metal 4 as native Windows programs.\n\nUnzip, run `TwistedMetal1234Recomp.exe`, and choose your own disc image for each game the first time you press Play. Cover art and the menu's icon download automatically on the first start.\n\nYou need your own USA disc image of each game: Twisted Metal (SCUS-94304), Twisted Metal 2 (SCUS-94306), Twisted Metal III (SCUS-94249, Rev 1), Twisted Metal 4 (SCUS-94560, Rev 1). No game data, BIOS or artwork is included.\n\nChanges since 1.0.0:\n- The menu's icon is no longer built into the program. It is downloaded on the first start, like the cover art, and then written into your own copy of `TwistedMetal1234Recomp.exe`. Icon: [Twisted Metal icon by rafaelsguimaraes](https://www.steamgriddb.com/icon/11744) on SteamGridDB.\n\nUnofficial fan project, non-commercial use only.\n"
    },
-   "relAt": 1797934595964
+   "relAt": 1798020085254
   },
   {
    "id": "twistedmetal4recomp",
@@ -2585,7 +2588,7 @@
     "date": "2026-10-11T20:59:48Z",
     "body": "**Full Changelog**: https://github.com/TechnicallyComputers/TwistedMetal4Recomp/compare/v0.3.36...v0.3.37"
    },
-   "relAt": 1797934596540
+   "relAt": 1798020085835
   },
   {
    "id": "rage-racer-pc",
@@ -2661,7 +2664,7 @@
     "date": "2026-11-28T14:56:56Z",
     "body": "# Vigilante 8 Classic v1.1\r\n\r\nWindows x64 update. Download **Vigilante8Classic-v1.1-win-x64.zip**.\r\n\r\n## What's new\r\n\r\n- **Two-disc setup.** Setup now takes both USA PlayStation discs, in either order, and shows which are ready: **Vigilante 8: 2nd Offense** (SLUS-00868) and the original **Vigilante 8 USA Rev 1** (SLUS-00510). The original disc supplies its soundtrack and the original crew's engine sounds.\r\n- **Setup repair.** Setup can fix a damaged install: missing or empty map files, missing or cut-off music, and a damaged engine-sound cache. Damaged files are kept as backups; healthy files, saves and settings are left alone.\r\n- **Easier disc picking.** The Windows setup window lets you browse for the exact disc file when the automatic search can't find it.\r\n- **Exit Game** is on the title menu below **Options** and closes the game cleanly.\r\n- **Menu fixes.** The title screen checks for Vigilante 8 Classic saves. Returning from a match to the 1 Player menu no longer leaves the old Exit Game line or a duplicate footer behind.\r\n- **Original car windows.** The original cars show their tinted, reflective windows in character select again.\r\n- **Fullscreen and window sizes.** F11 switches to borderless fullscreen at your desktop size. Windowed mode only offers sizes that fit your screen.\r\n- **Anti-aliasing fallback.** If your graphics driver rejects an anti-aliasing setting, the game keeps running and the menu shows the mode actually in use.\r\n- **Lower startup memory.** Enhanced textures load with less memory, and the log records how far graphics startup got, to help diagnose crashes.\r\n\r\nAll five runtime mods are included, unchanged from 1.0.\r\n\r\n## Install\r\n\r\n1. Extract the ZIP to a new, writable folder. Don't run the game from inside the ZIP. Keep the `mods` folder beside **Vigilante8PC.exe**.\r\n2. Run **Vigilante8PC.exe** and browse to the CUE for each disc. Keep every BIN file next to the CUE that references it.\r\n3. When both discs show as verified, choose **Launch ga"
    },
-   "relAt": 1797934597712
+   "relAt": 1798020087100
   },
   {
    "id": "yu-gi-oh-forbidden-memories-recompiled",
@@ -2708,7 +2711,7 @@
     "date": "2026-10-11T15:30:19Z",
     "body": "This release adds an Android app and a native Mac version, card effects for monsters, spells and traps, monster fights in 3D Monsters, and a reworked FM Editor. Existing saves and settings carry over, and mods made for v0.1.2 and v0.2.0 still work. Save states from earlier versions don't load.\r\n\r\n**Downloads**\r\n- Windows: `yfm-redecomp-v0.3.0-windows.zip`, run `memories-pc.exe`\r\n- Linux: `yfm-redecomp-v0.3.0-linux.tar.gz`, run `./memories-pc`\r\n- Android (arm64, new): `yfm-redecomp-v0.3.0-android-arm64.apk`, install it and pick your disc image on first launch\r\n- macOS (Apple Silicon, new): `yfm-redecomp-v0.3.0-macos-arm64.zip`, open `YFM Re-Decomp.app`. It isn't notarized by Apple: the first time, allow it under System Settings > Privacy & Security > Open Anyway (the README in the zip explains it)\r\n- FM Editor (optional, Windows/Linux): `fm-editor-v0.3.0-*`, extract next to `memories-pc`\r\n- Forbidden Memories HD (optional, 108 MB): `yfm-redecomp-hd-mod-v0.3.0.zip`, extract into the game folder and turn it on in the Mods window. On Android, use HD pack... in the Mods panel\r\n\r\nTo update on PC, extract over your old folder. A new install asks for your own USA (SLUS-01411) `.bin` disc image; no game data is included.\r\n\r\n**New platforms**\r\n- Android app with touch menus, Mods and Controls panels in the game, mod import from a .zip, one-tap HD pack download and auto-rotate (thanks MaChInEgUn3)\r\n- Native macOS app for Apple Silicon, with the bundled mods (thanks DaVinciLord)\r\n\r\n**Added**\r\n- Monster effects: mods can make a monster heal, deal damage and more when it is summoned, flipped, attacks or is destroyed, with the game's own LP splash\r\n- Spell and trap effects defined in a mod, which the CPU knows how to play (thanks yamyi)\r\n- 3D Monsters: an anime-style summon, monsters stay on the field in the overhead view, and monsters fight with their arena attacks (thanks TiagoSSGaspar)\r\n- Saves from emulator memory cards (ePSXe, DuckStation, RetroArch, DexDrive and more) can be"
    },
-   "relAt": 1797934598599
+   "relAt": 1798020088188
   },
   {
    "id": "def-jam-vendetta-recomp",
@@ -2755,7 +2758,7 @@
     "date": "2026-12-13T22:05:04Z",
     "body": "### Fixed\n- **Hell in a Cell: the computer keeps its eyes on you on its way to the door.** In 0.8.1 it turned to face where it\n  was walking. Now it faces its opponent the whole way, from the ring, the floor inside the cell or outside round the\n  cell. It walks backward when the door is behind it and forward when its opponent is ahead, without its legs walking\n  one way while it moves the other. It still turns to the door to break it.\n\n### Good to know\n- Walking sideways past its opponent, the computer slides a little, as your own wrestler does (the game has no\n  sideways step).\n- Comes with the mod kit v0.6.0 and the Blender plugin v0.5.0, as 0.8.0 did.\n- To update, press **Update** when the game asks as it starts, or on the settings program's Play page. Your saves,\n  settings, projects, mods and your work in the mod kit stay as they are.\n- **If you have 0.5.1**, its settings program can't update itself: download this version's zip and unzip it over your\n  game folder, replacing the files, then open the settings program.\n- After the update Windows may show \"Windows protected your PC\" again (the program isn't signed yet): click\n  **More info**, then **Run anyway**.\n"
    },
-   "relAt": 1797934599152
+   "relAt": 1798020088696
   },
   {
    "id": "street-recomp-v3",
@@ -2797,7 +2800,7 @@
     "date": "2026-10-20T16:37:14Z",
     "body": "## What's new in v1.4.1\r\n\r\n- **Choose your DLSS version.** The launcher (Graphics section) now shows the NVIDIA DLSS version in use and has a **Use another DLSS DLL...** button: pick an `nvngx_dlss.dll` you have (for example a newer one from another game, or your own build) and it is installed in the renderer folder. Files that are not NVIDIA's signed DLSS are only used after a warning, and the previous file is always kept (`nvngx_dlss.prev.dll`, choose it to go back).\r\n\r\nEverything from **v1.4** is included: DLSS with the game's real depth + motion vectors estimated on the GPU (Vulkan and Direct3D 12), PCSX2's SPU2 sound, the browser-version improvements and the easier, faster game preparation with progress.\r\n\r\n## How to play / update\r\n\r\nDownload **NBAStreetV3-PC-1.4.1.zip**, extract it (over your old folder is fine), double-click **Launcher.cmd**, choose your own NBA Street V3 ISO and click **Prepare game** (only once; steps already done are reused), then **PLAY**. HD textures are installed automatically.\r\n\r\nNo game files are included: the game is rebuilt on your PC from your own disc image.\n\n## Mac: ready to play, nothing to compile\n\nDownload **NBAStreetV3-Mac-1.4.1.zip** (Apple Silicon, macOS 14 or newer). Unzip it, drag **NBAStreetV3.app** to Applications and open it. Choose your own NBA Street V3 USA ISO (SLUS-21126) and click **PLAY**. The app mounts the ISO read-only while you play. Online play (community server) is on by default.\n\nFirst start only: the app is not signed with an Apple developer account. On macOS 15 or newer, double-click it, close the warning, then go to System Settings > Privacy & Security > **Open Anyway**. On macOS 14, right-click > Open. You can also run `xattr -dr com.apple.quarantine /Applications/NBAStreetV3.app`.\n\nSaves, graphics settings and logs: `~/Library/Application Support/NBAStreetV3`. The app holds the game's code already recompiled; no disc files are included.\n"
    },
-   "relAt": 1797934599710
+   "relAt": 1798020089232
   },
   {
    "id": "rampagere",
@@ -2832,7 +2835,7 @@
      "https://cdn2.steamgriddb.com/logo/614a4db226bdaf4ffdbf60e37eda9213.png"
     ]
    },
-   "stars": 76,
+   "stars": 77,
    "rel": {
     "tag": "v1.2.9",
     "name": "RampageRE v1.2.9",
@@ -2840,7 +2843,7 @@
     "date": "2026-12-15T20:24:57Z",
     "body": "RampageRE v1.2.9\n\nThe city on the PS Vita.\n\n- PS Vita: the buildings, the background and the ground are drawn. Only the monster and the score showed, in front of\n  one plain colour (issue #9). The game has not been tried on a Vita again since this fix: please tell in issue #9\n  how it looks and runs.\n\nThe other versions play as v1.2.8 does.\n\nWindows: unzip and start RampageRE.exe; at the first start it asks for your own disc image (.iso) of the European (SLES-53800) or USA (SLUS-21323) PS2 disc, or its RAMPAGE.VOL, reads it where it is and remembers it (RampageRE-dev.exe is the same with a console and the command line of docs/NATIVE.md, e.g. RampageRE-dev.exe D:\\RAMPAGE.VOL Chicago 1). Linux / Steam Deck: unpack the .tar.gz and start ./rampage /path/to/your.iso (or RAMPAGE.VOL; needs SDL2), which opens the front end; on the Steam Deck add rampage to Steam as a non-Steam game with that path as its launch option, so the Deck's controls work as a pad. Android (7.0 and up, arm64 or x86_64): install the .apk from the -android.zip; at the first start it asks for your disc image (.iso) and copies RAMPAGE.VOL and the ELF out of it once (1.35 GB). Switch (homebrew, experimental): unpack the -switch.zip onto the SD card and put your disc image into /switch/rampagere/. PS Vita (homebrew, experimental): install the .vpk from the -vita.zip with VitaShell and put your disc image into ux0:data/rampagere/; it needs ur0:data/libshacccg.suprx (ShaRKBR33D). Keys, controls and options: docs/NATIVE.md. The game files are not included - see README.md.\n"
    },
-   "relAt": 1797934600236
+   "relAt": 1798020089874
   },
   {
    "id": "fukami",
@@ -2937,7 +2940,7 @@
      "https://cdn2.steamgriddb.com/logo/e002053e617cb421a0e25a2908e89ccc.png"
     ]
    },
-   "stars": 266,
+   "stars": 267,
    "rel": {
     "tag": "v0.4.189",
     "name": "SafeHouse 0.4.189",
@@ -2945,7 +2948,7 @@
     "date": "2026-12-03T00:23:07Z",
     "body": "SafeHouse 0.4.189, built 2026-12-02 from 1479a865.\n\n## Changes\n\n- Android: refuse a custom Vulkan driver built for another Adreno generation\n- OpenGL / GLES: read the vertex stage's storage blocks as texture buffers where the driver allows too few\n- Vulkan: run on Vulkan 1.1 / 1.2 devices through the 1.3 features' extensions\n\n## Downloads\n\n| For | File |\n|---|---|\n| Windows, installer | `SafeHouse-Launcher-Windows-x86_64-Setup.exe` |\n| Windows, portable (unzip and open `SafeHouse.exe`) | `SafeHouse-Launcher-Windows-x86_64-Portable.zip` |\n| Windows on ARM, installer | `SafeHouse-Launcher-Windows-arm64-Setup.exe` |\n| Windows on ARM, portable | `SafeHouse-Launcher-Windows-arm64-Portable.zip` |\n| Linux and Steam Deck, AppImage | `SafeHouse-Launcher-Linux-x86_64.AppImage` |\n| Linux, archive | `SafeHouse-Launcher-Linux-x86_64.tar.gz` |\n| Linux on ARM (Steam Frame), AppImage | `SafeHouse-Launcher-Linux-aarch64.AppImage` |\n| Linux on ARM, archive | `SafeHouse-Launcher-Linux-aarch64.tar.gz` |\n| macOS, Apple silicon | `SafeHouse-Launcher-macOS-arm64.dmg` |\n| macOS, Intel | `SafeHouse-Launcher-macOS-x86_64.dmg` |\n| Nintendo Switch (homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse.nro` |\n| Nintendo Switch 2 (kaiHEN homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse-NX2.nro` |\n| Android and Meta Quest (preview) | `SafeHouse-Android-arm64-v8a.apk` |\n| iPhone and iPad (sideload with AltStore, SideStore or Sideloadly; in testing) | `SafeHouse-iOS.ipa` |\n\nThe launcher updates itself (Settings > Launcher > Check for updates). SHA-256 checksums are in `SHA256SUMS`.\nOn macOS, open the app with right-click > Open the first time. The packages contain no game data.\n"
    },
-   "relAt": 1797934601361
+   "relAt": 1798020091076
   },
   {
    "id": "celosia",
@@ -3006,7 +3009,15 @@
      "https://cdn2.steamgriddb.com/logo/f00b420b76dae6c8df2a02a8d1b4126b.png"
     ]
    },
-   "stars": 105
+   "stars": 106,
+   "rel": {
+    "tag": "v0.2.0",
+    "name": "Shadow of the Colossus for PS Vita 0.2.0",
+    "url": "https://github.com/HenryKun55/celosia/releases/tag/v0.2.0",
+    "date": "2026-12-23T02:53:49Z",
+    "body": "Test build 0.2.0 for PS Vita.\n\n**Fixed**\n- Grabbing the first climbing wall (the R1 tutorial vine wall on the way to the first colossus) could throw Wander far away and kill him. He now holds on and climbs.\n\n**Changed**\n- More of the game now runs as rewritten native code, and some of its work moved to a second CPU core. The picture and the gameplay should be the same as in 0.1.\n\n**Install / update**\n- New install: install `celosia.vpk` with VitaShell; the game data goes in `ux0:data/celosia` as before.\n- Already on 0.1.0: the game finds this version at start; open the options menu (Select twice) to update. Saves and settings are kept.\n\nPlease report crashes, freezes, broken graphics and places where the frame rate got worse, with where they happened.\n"
+   },
+   "relAt": 1798020091682
   },
   {
    "id": "timesplitters",
@@ -3106,7 +3117,7 @@
      "https://cdn2.steamgriddb.com/logo/9bc804e36dfda950c21b6022e67863ef.png"
     ]
    },
-   "stars": 110,
+   "stars": 111,
    "rel": {
     "tag": "v1.6.5",
     "name": "Crystal Cut 1.6.5: AMD on Windows, scopes, doors",
@@ -3114,7 +3125,7 @@
     "date": "2026-12-21T07:57:39Z",
     "body": "# Crystal Cut 1.6.5: AMD on Windows, scopes, doors\n\nA fix round for everything that came in after 1.6.4. Thanks for the reports, logs and videos.\n\n## What changed\n\n**AMD on Windows**\n- Fixed a crash at the first picture on some AMD cards under Windows (RX 7900 XTX report). The finished picture was copied before the graphics card had handed it over completely. A picture that is not complete is now skipped for that one frame instead of crashing.\n- The specialised draw shaders are now only used on Mesa drivers (Linux with AMD or Intel, Steam Deck), where they help. The AMD driver on Windows built them for ages, so it now uses the normal shaders like Nvidia.\n\n**Mouse aiming**\n- Using a door, button or switch no longer snaps your view back to the horizon. The game moves the view there in one big step, which the mouse aiming let through until now.\n- Switching weapons while still zoomed lets go of the aim for a moment, so the next weapon starts with its own zoom.\n\n**Widescreen**\n- The Vintage Rifle scope (Chicago) no longer shows strips of the level left and right of the scope in 16:9. Everything outside the scope ring is black now, like on the PS2.\n\n**PAL**\n- Arcade League matches in PAL 60 Hz no longer end early (#63). The time limits were still counted at 50 Hz, so a 5 minute match was over after 4:10.\n\n**Lukas** promised to test this one right away. He also promised to bring snacks last time, so we will see.\n\n## Updating\nThe launcher picks this up by itself. Start the launcher and press Update. The game is set up again once (a few minutes), your saves are kept.\n\n## Still known\n- Older Nvidia cards (GTX 1050 class) need 1x resolution for full speed in matches.\n- Field of view slider and 32:9 are still off, they come back in a later update.\n"
    },
-   "relAt": 1797934603305
+   "relAt": 1798020092785
   },
   {
    "id": "zoe-recompiled",
@@ -3167,7 +3178,7 @@
     "date": "2026-11-14T14:22:43Z",
     "body": "# ZOE Recompiled Version 1.1.0 Patch Notes:\r\n\r\nIn 1.0, a PC that could not finish every frame in time slowed the whole game down: slow motion and crackling sound.\r\nFrom this version the game and its sound stay at full speed, and a PC that falls behind shows fewer frames instead.\r\n\r\nThe game also needs less CPU than before.\r\n\r\n### What's new\r\n- **The game should no longer run in slow motion on slower PCs.** When a frame is late, the next one is skipped and the\r\n  game catches up. Controls, physics and music keep their normal speed.\r\n- **Clean sound on slower PCs.** The crackling came from the slowdown and is gone with it.\r\n- **Less CPU work per frame.** The game's sound driver now runs as native code, and the timing code was trimmed.\r\n\r\n#### What runs as native PC code\r\n- **The game's own program** (all 37,386 functions of game logic, AI, physics, menus): translated from PS2\r\n  machine code to C++ and compiled for your CPU. Since 1.0.\r\n- **The vector-unit programs** that build the 3D geometry and particles: compiled ahead of time. Since 1.0.\r\n- **The sound driver**, Konami's own code that sequences the music and sound effects: compiled ahead of\r\n  time. New in 1.1.0; it was interpreted one instruction at a time before.\r\n- **Drawing**: the PS2's graphics commands are drawn by your graphics card through OpenGL.\r\n\r\n### What is still modelled in software\r\n- **The sound chip** that mixes the 48 voices into the audio you hear.\r\n- **The graphics chip's rules** (how PS2 drawing commands are interpreted before they reach your graphics card).\r\n- **PS2 timing**: the scheduler that keeps the game, sound and video in step.\r\n\r\nThese three are why a fast CPU still helps, and they are what we are working on next.\r\n\r\n### Testing \r\nOn our test laptop (Intel i7-1165G7, Iris Xe graphics, 16:9):\r\n\r\n| Scene | 1.0.1 | 1.1.0 |\r\n|---|---|---|\r\n| First Battle | slows to about 80% speed | full speed, 50-59 frames per second shown |\r\n| Nebula Boss Fight | 72-82% speed, crackling sound | full sp"
    },
-   "relAt": 1797934603922
+   "relAt": 1798020093337
   },
   {
    "id": "shadowrecomp",
@@ -3228,7 +3239,7 @@
      "https://cdn2.steamgriddb.com/logo/7268f78c347127af3f3fb7dcdc812036.png"
     ]
    },
-   "stars": 495,
+   "stars": 498,
    "rel": {
     "tag": "v1.0.1",
     "name": "v1.0.1",
@@ -3236,7 +3247,7 @@
     "date": "2026-11-23T01:20:08Z",
     "body": "> [!NOTE]\r\n> Updates for Shadow Recompiled do NOT need a complete reinstallation of the game.\r\n\r\n> [!IMPORTANT]\r\n> **No game files are included.**\r\n>\r\n> You need your own Xbox copy of the game to install or build Shadow Recompiled.\r\n\r\n> [!WARNING]\r\n> If your antivirus software flags Shadow Recompiled, it is a false positive. Builds downloaded from this page are always going to be safe.\r\n\r\nIf you run into visual issues, try updating your graphics drivers.\r\nOr switching between D3D12/Vulkan.\r\n\r\nWhich backend is faster depends on GPU.\r\n\r\n## Changelog\r\n* Various High FPS fixes for more accurate high-FPS gameplay [(see here for list)](https://github.com/FoxWorkshop/ShadowRecomp/milestone/2?closed=1)\r\n* Controller port assignment is now based on first 'A' (bottom button) or 'Start' button press. You can press  'F5' on your keyboard to reset the bindings if you switch controllers mid-game.\r\n* Pipeline compile speed on first boot is improved significantly, with an indicator shown on boot when switching backends when its slow.\r\n* Fixed a crash with some iGPUs when playing on DirectX 12 - https://github.com/FoxWorkshop/ShadowRecomp/issues/198\r\n* Fixed a memory overflow with a rendering function (geo verts, spin dash, homing attack aura...) in https://github.com/FoxWorkshop/ShadowRecomp/pull/205 (in most cases in v1.0.0, players were not affected). Thank you @squidbus\r\n* Flatpak fixes for some scenarios. Thank you @squidbus and @hypevhs\r\n* Modloader fixes for Linux and Flatpak versions where codes weren't applying\r\n* Fixed a bug in the Mod Loader that prevent Trail color to be edited with `colors.ini`\r\n* Added Crash Dump on Windows\r\n* Fixed a bug that would prevent to display an error to the user if the minimum config specs isn't reached \r\n\r\n<details>\r\n<summary>GitHub Auto Release Notes Here</summary>\r\n\r\n## What's Changed\r\n* flatpak: specify entrypoint executable by @hypevhs in https://github.com/FoxWorkshop/ShadowRecomp/pull/214\r\n* Write crashdumps on windows by @dreamsyntax "
    },
-   "relAt": 1797934604510
+   "relAt": 1798020093901
   },
   {
    "id": "finesthourremastered",
@@ -3285,7 +3296,7 @@
      "https://cdn2.steamgriddb.com/logo/bf0dbce5e0d3cea97d0588a52c8eef54.png"
     ]
    },
-   "stars": 215,
+   "stars": 216,
    "rel": {
     "tag": "update",
     "name": "Latest update (2026-11-23)",
@@ -3293,7 +3304,7 @@
     "date": "2026-11-23T14:31:03Z",
     "body": "# Finest Hour Remastered: latest update\n\nThe latest fixes for Finest Hour Remastered 1.0, all in one small program. It is cumulative: it updates any earlier\ninstallation of 1.0 to the latest version, whichever version it has now. Your settings (`codfh.toml`) and saved\ngames are kept.\n\nNew installations do not need it: the installer on the [1.0 release](https://github.com/crazyriddler/FinestHourRemastered/releases/tag/v1.0)\nalways carries the latest update and installs it with the game.\n\n> [!IMPORTANT]\n> The baked lighting update of 19 October has been withdrawn: it broke too many things. This update brings any\n> installation back to the version before it, that update's included (its baked lighting files are removed, the\n> textures it changed restored), and brings earlier versions up to it as usual. Your settings and saved games are\n> kept.\n\n## How to update\n1. Download `FinestHourRemasteredUpdate.exe`.\n2. Run it and choose the folder where Finest Hour Remastered is installed, then **Update**.\n\nThe version installed is in `version.txt` beside the game. Unattended:\n`FinestHourRemasteredUpdate.exe --update \"C:\\Games\\Finest Hour Remastered\" --log update.log` (exit code 0 updated,\n1 failed).\n\n## Changes since 1.0\n- The world's animated textures now move, as their artists made them: the light caustics on the sewer walls, the\n  falling water, the Volga and the rivers, glowing coals, fans and more. The game always ran these animations, but\n  RenderWare drew those surfaces without them: their sectors never had the material effects turned on.\n- The pause screen: the key and button pictures are square on wide screens and no longer overlap the prompt before\n  them (at 4:3 too). On the controller, B now leaves the pause screen from any of its pages, as START does: the game\n  showed B for continue and back but never bound it there.\n- Shadows go from Off to High: Ultra is gone (it cost a lot of GPU time for little difference). The presets now set\n  High shadows on Very High, Mediu"
    },
-   "relAt": 1797934605084
+   "relAt": 1798020094418
   },
   {
    "id": "dead-rising-2-case-zero-xenon-recomp",
@@ -3334,7 +3345,7 @@
     "date": "2026-10-14T05:12:20Z",
     "body": "\n# ⚠️ ONLINE PLAY — READ THIS FIRST\n\n> [!WARNING]\n> **DO NOT launch the game executable directly if you want online features.**\n>\n> Launch the game through the **[XenonLive Launcher](https://github.com/wivi514/XenonLive_Launcher)** for:\n>\n> **🎮 Online / Co-op · 🏆 Achievements · 👤 Gamertag · 👥 Friends**\n>\n> Starting the game any other way = **OFFLINE MODE ONLY**.\n\n> **This is the final release.** The maintainer has stopped working on the port, so no\n> further updates are planned and issues may go unanswered. The code, the recompiler\n> patches and the whole development record stay in the repository for anyone who wants\n> to continue it (`docs/final-state.md`).\n\nCo-op can now be played to the end, three new detail settings bring distant zombies,\nbuildings and shadows closer to what you see up close, Chuck's hair stops flickering, and\nthe renderer is about 1 ms a frame faster in big crowds.\n\n**Upgrading from v1.1.2:** unpack over your existing folder, or let the launcher install\nit — settings and saves live outside the game folder and are untouched. Your unpacked\ngame data is reused, and **your existing saves load normally**.\n\n> **First launch after this update does two one-off preparation passes** and then never\n> again: **PREPARING SHADERS** (part of the shader cache is rebuilt — this is the hair\n> fix reaching your install) and a few seconds of regenerating the patched game data\n> (for the co-op ending). Both are the update working, not a hang.\n\n### 🍎 New: macOS (Apple Silicon)\n\nThe first macOS build: `CaseZeroRecomp-macos-arm64.zip`, for Macs with an M1 or newer\nchip. It is an **early build**: tested on one M1 MacBook Air, where it plays, but expect\nrough edges (see Known limitations).\n\n1. Unzip it, then move the `CaseZeroRecomp` folder wherever you want to keep it.\n2. **Before the first launch**, open Terminal and run this once (drag the folder onto the\n   Terminal window to fill in its path):\n   ```\n   xattr -dr com.apple.quarantine ~/Downloads/CaseZeroRecomp"
    },
-   "relAt": 1797934605585
+   "relAt": 1798020095024
   },
   {
    "id": "dead-rising-2-case-west-xenon-recomp",
@@ -3372,7 +3383,7 @@
     "date": "2026-10-14T07:58:21Z",
     "body": "> [!WARNING]\n> ## 🌐 WANT ONLINE FEATURES?\n>\n> **Launch the game through the [XenonLive Launcher](https://github.com/wivi514/XenonLive_Launcher).**\n>\n> XenonLive is required for:\n> - 🎮 Online / co-op\n> - 🏆 Achievements\n> - 👤 Gamertag\n> - 👥 Friends\n>\n> **If you start the game any other way, it will run in OFFLINE MODE only.**\n> Single-player will still work normally.\n\n# Dead Rising 2: Case West — Native PC Port v1.1.2\n\n**v1.1.2 is the maintainer's official final build.** The original maintainer has\nstopped active development, but community forks, improvements, and pull requests\nare encouraged. Issues and pull requests may go unanswered.\n\nThis release brings the project to its final planned state across Windows, Linux,\nSteam Deck, and Apple Silicon Mac. It includes the following since v1.1.1:\n\n### Platforms and reliability\n\n- Apple Silicon macOS build, packaged as a self-contained app bundle.\n- Dedicated Steam Deck build with Deck-oriented defaults and no desktop launcher.\n- Improved Windows and macOS startup, Vulkan setup, and crash/diagnostic reporting.\n\n### Rendering and settings\n\n- Renderer fixes for widescreen fills, depth precision, resolve write-back, cube\n  snapshots, and shader/texture resource handling.\n- Zombie detail and shadow-bias controls in the visuals settings.\n- Static world detail uses the game's original 1.0 scale and is no longer an\n  adjustable setting.\n\n### Modding and diagnostics\n\n- Expanded support for community content, including larger zombie and shader\n  pools, audio substitutions, and a `game_mods/` overlay.\n- Additional frame, vertex-shader, and machine diagnostics for troubleshooting.\n\n## Downloads\n\n- Windows: `CaseWestRecomp-windows-x86_64.zip`\n- Linux: `CaseWestRecomp-linux-x86_64.tar.zst` or\n  `CaseWestRecomp-linux-x86_64.AppImage`\n- Steam Deck: `CaseWestRecomp-steamdeck-x86_64.tar.gz`\n- Apple Silicon Mac: `CaseWestRecomp-macos-arm64.zip`\n\nThe downloads contain no game data. You must supply your own Dead Rising 2: Case\nWest XBLA p"
    },
-   "relAt": 1797934606238
+   "relAt": 1798020095537
   },
   {
    "id": "skate3recomp",
@@ -3424,7 +3435,7 @@
      "https://cdn2.steamgriddb.com/logo/cd0a367609edbff66dfe2e12d85619ff.png"
     ]
    },
-   "stars": 1892,
+   "stars": 1895,
    "rel": {
     "tag": "v2.1.1",
     "name": "v2.1.1",
@@ -3432,7 +3443,7 @@
     "date": "2026-12-08T22:03:06Z",
     "body": "v2.1.1 maintenance and performance release of Skate 3 Recomp for Windows, Linux, and macOS (ARM / Experimental).\n\nThis update addresses the top issues reported after v2.1.0 - Windows frame stalls and audio crackling, settings resetting to defaults on non-ASCII Windows user profiles, and an intermittent Linux boot hang - along with reversed-Z depth precision and native renderer optimizations. Saves, settings, and installed game files from earlier v2 releases carry over unchanged; just replace the folder with the new one.\n\n## Downloads\n\n- Windows: `Skate3Recomp-Windows.zip`\n- Linux: `Skate3Recomp-Linux.zip`\n- macOS: `Skate3Recomp-macOS.zip`\n\n## Changes\n\n#### Performance, audio, and thread scheduling\n\n- Reverted `ignore_thread_priorities` default to `true` on Windows, eliminating 10-36 ms priority-inversion frame stalls, steep min-FPS drops, and audio crackling introduced in v2.1.0 (#214, #215)\n- Boosted the Windows SDL steady audio pacer thread to `THREAD_PRIORITY_HIGHEST` and smoothed catch-up backlog draining on resync (#214, #215)\n- Added startup SDL audio driver, device, format, and buffer-size logging to aid future audio troubleshooting (#215)\n\n#### Settings persistence and Unicode Windows paths\n\n- Fixed settings and profiles resetting back to defaults after Apply & Restart on Windows accounts or install folders containing accented or non-ASCII characters (#217, #73)\n- Read Windows `APPDATA` through wide `_wdupenv_s` with `SHGetKnownFolderPath` fallback so non-ASCII user profile paths are not mangled, and opened all TOML config/profile files through native wide filesystem streams\n- Preserved existing `settings.toml` on transient open errors, added brief Windows retries for config open and atomic rename, replaced narrow path conversions across startup/VFS/shader cache/logging with UTF-8 helpers, and added a short-path fallback for `spdlog` on non-ACP directories\n\n#### Linux and macOS\n\n- Fixed an intermittent black-screen hang at boot on Linux (and macOS) by adding"
    },
-   "relAt": 1797934606756
+   "relAt": 1798020096141
   },
   {
    "id": "tip-recomp",
@@ -3468,7 +3479,7 @@
      "https://cdn2.steamgriddb.com/logo/6b92eb77d8570eda9ec81399569a5183.png"
     ]
    },
-   "stars": 286,
+   "stars": 287,
    "rel": {
     "tag": "1.15.0",
     "name": "ReTiP 1.15.0",
@@ -3476,7 +3487,7 @@
     "date": "2026-11-10T04:15:12Z",
     "body": "- Xbox Live Support Using RexLiveLess a xbox guide replacement that has cross game support, crate sending is broken but will be fixed in 1.16\r\n- Garden Store menu is fixed\r\n- Racing challenges are fixed, I removed the grass shells since they are ugly and make it so the ground renders\r\n- Mod support is enhanced using RexFabric\r\n- Rexglues version updated to 1.10 which means that we are no longer using the forked sdk\r\n- Unlimited garden space is more stable, but saves are not\r\n- The Vision camera now works"
    },
-   "relAt": 1797934607289
+   "relAt": 1798020096696
   },
   {
    "id": "nocturnerecomp",
@@ -3545,7 +3556,7 @@
     "date": "2026-11-05T17:38:39Z",
     "body": "# Get the game on [Goopie](https://goopie.xyz/#/library/nocturnerecomp)!\r\n\r\n## Features\r\n\r\n* You can now click on the version number in the launcher to see the complete changelog of all releases from GitHub.\r\n* An additional screen (\"JOURNEY BACK TO 1792...\") will now be displayed when starting a new game.\r\n* The game's settings have been reordered in both the overlay and the native page.\r\n* You can now toggle both the background and clouds without using mods.\r\n* Mods can now ship custom screen size presets for the game.\r\n\r\n## Bugfixes\r\n\r\n* Fixed a bug where English dialogue text would flow weirdly with JP voices.\r\n* Fixed a bug where the game would think that it failed to start even when it didn't.\r\n* Fixed a bug where a thin horizontal row was always printed on screen.\r\n* Fixed a bug where you could skip all of the FMVs without clearing the game first.\r\n* Fixed a bug where the `texture_dump_enabled` cvar wasn't working anymore.\r\n* Fixed a bug where the game would crash at startup when failing to load a mod for any technical reason.\r\n\r\n**Full Changelog**: https://github.com/birabittoh/NocturneRecomp/compare/v1.5.1...v1.5.2\r\n"
    },
-   "relAt": 1797934607843
+   "relAt": 1798020097254
   },
   {
    "id": "rayman3-hd-recompiled",
@@ -3587,7 +3598,7 @@
     "date": "2026-12-15T22:43:29Z",
     "body": "# Rayman 3 HD Recompiled v1.7.1\r\n\r\nThis maintenance update addresses a Linux startup issue reported on Steam Deck, prevents unintended RenderDoc loading, and improves Settings consistency across Windows and Linux.\r\n\r\nWindows and Linux remain available under the same release. Linux support remains experimental.\r\n\r\n## Linux & Vulkan Compatibility\r\n\r\n- **Native 1080p rendering:** Fixed a missing depth-handling operation in the Vulkan 1.5x rendering mode that caused the game to close during startup on the reported Steam Deck configuration. The fix supports the depth-format compatibility path used by drivers such as AMD RADV.\r\n- **Auto rendering resolution:** Linux now uses the same selection policy as Windows. On a 1280x800 display, Auto selects 720p (1x) rather than 1440p (2x).\r\n- **Rendering scale diagnostics:** Corrected Linux support reports that incorrectly listed the 1.5x rendering scale as 1x. Reports now identify the requested and effective rendering scales more accurately.\r\n- Normal launches now clear inherited developer and rendering-scale overrides that could interfere with the selected settings.\r\n\r\n## Reliability & Diagnostics\r\n\r\n- **RenderDoc overlay:** Prevented the runtime from automatically loading RenderDoc merely because it is installed on the system. This addresses the unintended capture overlay reported on Linux and applies to both Windows and Linux. Intentional developer capture workflows remain available.\r\n\r\n## Settings\r\n\r\n- Renamed the 1.5x rendering resolution option to **1080p (1.5x)** to match the other resolution options. Existing preferences are preserved.\r\n- Updated the English and Turkish descriptions for **Rendering resolution**, **V-Sync**, and **Frame Generation** to reflect their availability on both platforms.\r\n- Made minor text consistency improvements and updated the included Linux documentation.\r\n\r\n## Updating\r\n\r\nClose the game and Settings before updating.\r\n\r\n**Windows installer:** Run `Rayman3HDRecompiled-1.7.1-windows-x64-setup.e"
    },
-   "relAt": 1797934608443
+   "relAt": 1798020097781
   },
   {
    "id": "xerenge",
@@ -3633,7 +3644,7 @@
      "https://cdn2.steamgriddb.com/logo/1f3f1ae7d482ddc4b5a930cfd8d104a6.png"
     ]
    },
-   "stars": 408,
+   "stars": 413,
    "rel": {
     "tag": "v0.4.19",
     "name": "0.4.19",
@@ -3641,7 +3652,7 @@
     "date": "2026-11-23T17:48:22Z",
     "body": "This is not a major update. It is a big optimization and bugfix release, with a\r\nlot of quality-of-life features that have waited their time.\r\n\r\nThe game comes built: the installer only needs your own Burnout Revenge disc\r\nimage (the European or the American release, see `SETUP.md`). Run the installer\r\nagain over an installed copy to update it; your settings and game files are kept.\r\n\r\nDownloads\r\n---------\r\n\r\n**Windows:** download `Burnout_Revenge_Installer-win-amd64.exe` and run it.\r\n\r\n**Linux:** download `Burnout_Revenge_Installer-x86_64.AppImage`, then\r\n\r\n```bash\r\nchmod +x Burnout_Revenge_Installer-x86_64.AppImage\r\n./Burnout_Revenge_Installer-x86_64.AppImage\r\n```\r\n\r\n**Android** (arm64, Adreno or Mali): install `Burnout_Revenge-android-arm64.apk`.\r\nIt opens as the installer: pick your disc image. A Mesa Turnip driver .zip is\r\noptional for Adreno phones whose own driver misbehaves. The fixed signing key\r\nlets later builds install over earlier ones while keeping your saves.\r\n\r\n**Xbox One** (Dev Mode): install `Xerenge-uwp.msix` and `xerenge.cer`, then set the app type to **Game** in Dev Home. The first run asks for the disc\r\nimage and installs it into developer storage.\r\n\r\n**macOS** (Apple silicon): download `Burnout_Revenge_Installer-macos-arm64.zip`,\r\nunzip it and run the app inside. It puts `Burnout Revenge.app` in `~/Applications`,\r\nso the game starts from Launchpad or Spotlight. The app is signed ad hoc, so allow\r\nit under System Settings, Privacy & Security, Open Anyway on the first launch.\r\n\r\n**Russian** (a mod): unzip `Xerenge-mod-locale_rus.zip` into the installed game's\r\n`game/mods/` and choose RUSSIAN in Driver Details > Settings > LANGUAGE. See\r\n`MODDING.md` to translate further or make a mod of your own.\r\n\r\n**Online play is still work in progress.** The installer points at the server\r\n(`94639.snk.wtf`) and games can be played across networks and VPNs, but the\r\nonline experience is not finished. It is planned to be fully fixed in the next\r\nrelease.\r\n\r\nWh"
    },
-   "relAt": 1797934609018
+   "relAt": 1798020098405
   },
   {
    "id": "renut",
@@ -3702,7 +3713,7 @@
      "https://cdn2.steamgriddb.com/logo/2fc19b731d0e79a28e20f126f0011d21.png"
     ]
    },
-   "stars": 266,
+   "stars": 267,
    "rel": {
     "tag": "gonnatakeasmallbreak",
     "name": "small break update",
@@ -3710,7 +3721,7 @@
     "date": "2026-12-02T23:25:49Z",
     "body": "* expanded the api to being able to handle self driving vehicle stuff \r\n\r\n* added a toggle for auto updates as to not force people into the next update unless they want to (NOTE: not updating will keep you from being able to post to leaderboards)\r\n\r\n* added a quit game button for you fullscreen enjoyers\r\n\r\n* added new support from rexfabric to give an in game model viewer (you can use it to edit things like textures on a model)\r\n\r\n* added sounds to the guide (thanks to @SolarCookies for commissioning someone for the new sounds that wont get us DMCA'd)\r\n\r\n* stopped providing tracyclient.dll for windows because its not needed.\r\n"
    },
-   "relAt": 1797934609552
+   "relAt": 1798020098933
   },
   {
    "id": "reblue",
@@ -3755,7 +3766,7 @@
      "https://cdn2.steamgriddb.com/logo/3dbf84403960b5d5b12b04dfdb8367cc.png"
     ]
    },
-   "stars": 971,
+   "stars": 972,
    "rel": {
     "tag": "v1.6.0",
     "name": "reblue v1.6.0",
@@ -3763,7 +3774,7 @@
     "date": "2026-12-15T01:12:06Z",
     "body": "**Full Changelog**: https://github.com/zolaware/reblue/compare/v1.5.0...v1.6.0\n"
    },
-   "relAt": 1797934610028
+   "relAt": 1798020099527
   },
   {
    "id": "kameorepowered",
@@ -3810,7 +3821,7 @@
     "date": "2026-11-05T00:07:35Z",
     "body": "**Full Changelog**: https://github.com/MaxDeadBear/KameoRePowered/compare/v0.3.3...v0.3.4"
    },
-   "relAt": 1797934611033
+   "relAt": 1798020100678
   },
   {
    "id": "lostodysseyrecomp",
@@ -3865,7 +3876,7 @@
      "https://cdn2.steamgriddb.com/logo/f8ddef048fe3cf39dd6f382d94d23160.png"
     ]
    },
-   "stars": 1119,
+   "stars": 1120,
    "rel": {
     "tag": "v1.2.3",
     "name": "",
@@ -3873,7 +3884,7 @@
     "date": "2026-12-20T11:40:52Z",
     "body": "### English\n\n- Fixed random freezes where the picture stopped while the sound kept playing (#796).\n- Started from RecompLauncher, the game no longer updates itself; the launcher does that (#805).\n- Linux (RecompLauncher): settings, saves and mods now live in the launcher's data folder, so its backups and cloud saves include your saves. Saves, profile and settings from an earlier version are copied there on first start; move mods over yourself. Setup no longer starts over after each update (#804).\n- The importer finds your discs even when they sit in or next to a folder with many other files (#747).\n- The glow around bright lights is smooth again at internal resolutions above 720p, instead of breaking into a grid of dots (#773).\n- Ambient occlusion no longer shows through spell effects and fog, which turned characters white or left their outline in the glow (#740).\n- Fixed the controls staying locked in High Town after the guard at the gate stops you, with the character walking against the closed gate (#785). Saves already stuck there work again.\n- Settings → DLSS model now also offers K, an older and much lighter model for RTX 20 and 30 cards (#807).\n- The skill list in Cheats now includes the eleven skills that were missing, such as Auto Shield, Counter Up and Angel Heart (#755).\n- Voices no longer fall behind the picture in long in-engine cutscenes (#772).\n\n### 简体中文\n\n- 修复画面随机卡住、声音仍继续播放的问题（#796）。\n- 从 RecompLauncher 启动时，游戏不再自行更新，改由启动器负责（#805）。\n- Linux（RecompLauncher）：设置、存档和模组现在放在启动器的数据文件夹中，启动器的备份和云存档会包含存档。旧版本的存档、档案和设置会在首次启动时复制过去；模组请自行移动。更新后不再需要重新导入（#804）。\n- 光盘文件所在的文件夹里还有大量其他文件时，导入程序也能找到光盘（#747）。\n- 内部分辨率高于 720p 时，强光周围的光晕恢复平滑，不再散成一格一格的光点（#773）。\n- 环境光遮蔽不再透过法术特效和雾气显现，角色不会再发白或在光效中露出轮廓（#740）。\n- 修复在富人区被门卫拦下后操作一直锁住、角色对着关闭的大门原地走的问题（#785）。已经卡在那里的存档也能继续玩。\n- 设置 → DLSS 模型新增 K：较旧但轻得多，适合 RTX 20/30 系显卡（#807）。\n- Cheats 的技能列表补上了缺少的 11 个技能，例如 Auto Shield、Counter Up 和 Angel Heart（#755）。\n- 较长的即时演算过场中，语音不再逐渐落后于画面（#772）。\n"
    },
-   "relAt": 1797934611758
+   "relAt": 1798020101237
   },
   {
    "id": "eternalsonatareprise",
@@ -3920,7 +3931,7 @@
     "date": "2026-12-03T20:34:38Z",
     "body": "# Get the game on [Goopie](https://goopie.xyz/#/library/eternalsonata)!\r\n\r\n## Features\r\n\r\n* You can now scan a QR code in the last page of the game's settings to access a Companion app.\r\n* You can install the Companion app to your phone from your favorite browser like any other PWA.\r\n* You can use the Companion app to see all of the game's maps and check your completion status for score pieces, sessions, equipment, abilities and much more.\r\n* You can now run in the overworld by holding Shift/RT.\r\n* You can now see the number of each collected score piece.\r\n* The game will now display its Discord Rich Presence when playing on Android.\r\n* All of the game's native settings have been reordered in thematic pages.\r\n* Mods can now extract the actual contents of each photo.\r\n* Mods can now access NPCs and enemies' positions and data.\r\n\r\n## Mod APIs\r\n\r\n* Overworld API v2\r\n* Photo API v2\r\n\r\n## Bugfixes\r\n\r\n* Fixed a bug that was making the game crash randomly while playing.\r\n* Fixed a bug where some textures were getting swapped randomly while playing.\r\n* Fixed a bug where the game used to allow you to use the same special move twice during a harmony chain.\r\n* Fixed a bug where the credits speed was wrong during the second half of the credits with PS3 assets.\r\n* Fixed a bug where the \"Enemy HP\" multiplier was not being applied correctly.\r\n* Fixed a bug where all models were semi-transparent inside Mysterious Unison.\r\n* Fixed a bug where you couldn't warp to Mysterious Unison's actual floors.\r\n* Fixed a bug where mods could not translate the Achievements screen's labels.\r\n* Fixed a bug where Beat's photos were not being saved with Unlocked framerate.\r\n* Fixed a bug where audio was slowing down the entire game in PS3 mode.\r\n* Fixed some bugs related to asset extraction on Android.\r\n\r\n**Full Changelog**: https://github.com/birabittoh/EternalSonataReprise/compare/v1.3.9...v1.4.0\r\n"
    },
-   "relAt": 1797934612336
+   "relAt": 1798020101822
   },
   {
    "id": "ac6-recomp",
@@ -4031,7 +4042,7 @@
      "https://cdn2.steamgriddb.com/logo/6623bf9cfcfa67bde0ee28fb444e6be6.png"
     ]
    },
-   "stars": 142,
+   "stars": 143,
    "rel": {
     "tag": "v0.10.82",
     "name": "v0.10.82 — Bike tricks on a pad",
@@ -4039,7 +4050,7 @@
     "date": "2026-12-18T18:42:35Z",
     "body": "## Changes\n\n- **Bike Gear: spinning the left stick on a kicker jump now does a trick and raises the trick rank (#489).** Before, a bike only did a trick when you raised one hand, as with the Kinect, and a gamepad has no way to do that. So the jump stayed at its plain rank, and the bike tutorial lesson \"Kicker Trick Increase\" could not be passed. Now you can spin the left stick as you take off, the same as on a board, which is what the lesson asks for. Boards and skates work as before.\n\n## Validation\n\n- **Bike and board tricks, from the Windows package** (a Free Race on Rocky Ridge as Sonic, with the left stick spun at the first big kicker):\n  - The bike Fortress does the trick: the rank goes from A to X, with AIR +100.\n  - The custom board still does its trick: the rank goes from A to S+, with AIR +060.\n- **The rest, as in 0.10.81:**\n  - **Windows x64 package:** a whole Dolphin Resort race on Vulkan with the validation layer (no errors, full speed) and on Direct3D 12; the title movie, Sharp scaling and an Avatar award; Direct3D 11 (experimental) at feature levels 11.1 and 11.0; the copy without AVX; resizing the window on Vulkan, Direct3D 12 and Direct3D 11; ultrawide (21:9) World Grand Prix mission races; the Plain race loading screen, touch buttons, choosing AVATAR with no model set, and the update check.\n  - **Linux archive** (Ubuntu 22.04 build, software rendering): it raced on a 1920x1080 and a 1024x768 display, the copy without AVX raced too, it opened a native Wayland window, and the window was resized during a race. The launcher still adds itself to the application menu.\n  - **macOS (M1) package:** a whole race at full speed with no MoltenVK errors, plus a race with sound, one with CPU difficulty Hard and one with the Plain race loading screen.\n  - **AYN Thor** (120 Hz screen): a whole race (0.999); touch and tilt (0.999); camera motion (1.000); Race step rate 120 (0.988); CPU difficulty Hard offline (0.999); all game threads on one CPU core, with sound (0.9"
    },
-   "relAt": 1797934613570
+   "relAt": 1798020102985
   },
   {
    "id": "ng2recomp",
@@ -4079,15 +4090,15 @@
      "https://cdn2.steamgriddb.com/logo/b31c224efdd8c42b02a6c95086af9694.png"
     ]
    },
-   "stars": 438,
+   "stars": 439,
    "rel": {
-    "tag": "v0.9.13",
-    "name": "v0.9.13",
-    "url": "https://github.com/gamboozino/ng2recomp/releases/tag/v0.9.13",
-    "date": "2026-12-21T21:13:21Z",
-    "body": "## What's Changed\r\n- Display: added Field of View (45 to 90, or 30 to 100 with `fov` in ng2.toml). Skippable cutscenes keep the game's own view (#226).\r\n- Display: removed Frame Interpolation in favor of 120 FPS (Fixed) and Variable (VFR), which draw real frames instead of blended ones. Maintaining both wasn't worth it (#231). If you used it, pick one under Display > Frame Rate.\r\n- Title menu: Exit Game now asks for confirmation first (#212).\r\n- Camera: finishers no longer start with too wide a view at 4:3 and 16:10.\r\n- New app icon background on Windows and Linux.\r\n"
+    "tag": "v0.9.15",
+    "name": "v0.9.15",
+    "url": "https://github.com/gamboozino/ng2recomp/releases/tag/v0.9.15",
+    "date": "2026-12-22T22:11:14Z",
+    "body": "- Fixed the game hanging after the results screen when 17 or more earned achievements were waiting to be unlocked, which can happen after playing with cheats unlocked (#234).\n- Fixed the camera jerking on its way back after looking up or down at 120 FPS and Variable (#232). Mouse look is steadier too, but some unevenness remains.\n- Rebound controls now work as soon as play starts after a chapter card or mission briefing (#183).\n- Auto Chapter Screen no longer holds Start on other screens.\n- The log no longer fills with a processor warning on CPUs with fewer than 6 threads.\n"
    },
-   "relAt": 1797934614106
+   "relAt": 1798020103584
   },
   {
    "id": "openng2",
@@ -4135,7 +4146,7 @@
     "date": "2026-11-05T19:54:05Z",
     "body": "No more GPU emulation. Ninja Gaiden II now runs natively on Vulkan.\n\nCompared with D3D12 at 7x resolution:\n- **64% less GPU time per frame**\n- **36% less power**\n\n*RTX 4090, Chapter 1 courtyard.*\n\n## New\n- **Native renderer:** on by default. D3D12 is still available in Recomp Settings.\n- **Temporal upscaling:** AMD FSR, with more options on supported GPUs.\n- **Upscaling modes:** Ultra Performance, Performance, Balanced, Quality and Native AA.\n- **Sharp HUD:** it's drawn after upscaling, at full output resolution.\n- **Real resolutions:** common sizes up to 4K, matched to your aspect ratio.\n- **New presets:** they follow your screen, and Ultra is your native resolution.\n\n## Changes\n- FSR 1.0 is now only on D3D12, or as a fallback if FSR can't run.\n- PCs without Vulkan 1.3 start on D3D12 automatically.\n\n## Fixes\n- Recomp Settings now line up when the picture is letterboxed.\n\n## Known issues\n- The sky may smear slightly during fast camera turns.\n- NG2's game logic is locked to 60 fps. I'm investigating a workaround.\n"
    },
-   "relAt": 1797934614669
+   "relAt": 1798020104339
   },
   {
    "id": "izunarecomp",
@@ -4183,7 +4194,7 @@
     "date": "2026-11-16T14:55:46Z",
     "body": "## v0.2.2.1 — Windows and Linux performance update\n\nA performance update for **Windows** and **Linux** (the Steam Deck included), from a rework of how the game\nis recompiled and drawn. Android and PS5 are unchanged in this release: use v0.2.2 for Android (its\noptimisation is still in progress) and v0.2.1 for the PS5.\n\n> [!NOTE]\n> **A black screen for a few seconds after START GAME is normal.** When you start the game from the hub,\n> the screen can stay black for some seconds before the game appears: wait for it, it is not a crash.\n\n**Recompiler**\n- The game's memory reads and writes are now ordinary ones the C++ compiler can optimise (before, every\n  one was forced to happen exactly as written), with the waits between threads kept correct.\n- The recompiler finds the game's busy-wait loops (41 of them, the main loop's wait for the render thread\n  among them) and makes them pause, then let other threads run, instead of spinning flat out. They do not\n  sleep: a sleep woke too late for the game's handoffs between its threads, so frames missed the screen's\n  refresh and 60 fps looked like 30.\n- Linux: calls between the game's functions are direct calls again (a \"large code model\" setting had made\n  every one an indirect call).\n- Linux: timed waits no longer spin through their last millisecond.\n- Direct3D's copies of its state into a command stream that the renderer never reads are skipped.\n\n**Renderer**\n- The game's shaders are built into the program, as on Android and the PS5: no shader build at the first\n  start, and no `dxcompiler.dll` / DXC libraries in the release.\n- The game's shaders read its memory and constants without 64-bit addresses, as plain uniform and storage\n  buffers — lighter for the GPU (the Steam Deck's 3D scene pass went from 5–17 ms to about 3–4 ms).\n- Strip index lists are kept in ordinary memory (no slow reads back from GPU-shared memory).\n- The game's index buffers are drawn as Vulkan index buffers, so the GPU reuses transformed vertices.\n- Whole"
    },
-   "relAt": 1797934615200
+   "relAt": 1798020104908
   },
   {
    "id": "pgr4-recomp",
@@ -4226,7 +4237,7 @@
     "date": "2026-11-23T07:39:48Z",
     "body": "v2.0.1 had broken online, and broken shifting, again, something on my end, **SINCERE APOLOGIES!** \r\nThis build (i hope) should fix shifting and online (i forgot to build the game with the EOS sdk)\r\nshifting *does* still miss, sometimes, but not as much as originally!"
    },
-   "relAt": 1797934615798
+   "relAt": 1798020105489
   },
   {
    "id": "pgr4-regpu",
@@ -4269,7 +4280,7 @@
     "date": "2026-12-13T01:39:23Z",
     "body": "## 0.5.5\n\n**Performance**\n- **Faster when the graphics card is the limit.** Track and car geometry now stays in the graphics card's own memory instead of being fetched from main memory for every draw, and the pixel shaders do less work. On a GTX 970 at 1080p with no frame cap, the main menu went from 53 to 75 fps and the London start line from 48 to 64. Where the processor is the limit, expect little change.\n- **No more lock at 40 fps.** With the 60 fps cap on, a PC just short of 60 was held at 40. It now runs as fast as it can.\n\n---\n\n**The first launch takes longer this time.** The shaders changed, so the game compiles them again behind its loading screen: about 12 minutes on our old test PC (FX-8350), less on newer processors. It only happens once; let it finish.\n\n**Updating:** use the launcher's Updates tab, or run `PGR4-Setup-0.5.5.exe` over your current install (settings and saves are kept). If you're on 0.1.5 or older, use the installer.\n\nIf you see broken geometry on cars or tracks, please send a report from the launcher.\n"
    },
-   "relAt": 1797934616327
+   "relAt": 1798020106091
   },
   {
    "id": "mcla-recomp",
@@ -4331,7 +4342,7 @@
     "date": "2026-10-29T15:55:01Z",
     "body": "The zip below is everything needed to build the game from your own disc: the build scripts, the SDK patches, the function hints and the host application. As always, it holds **no game code, assets or keys**; the build takes those from your own copy of *Midnight Club: Los Angeles Complete Edition* (USA/Europe, Xbox 360) on your machine.\n\nBoth changes are by ZaidNx (#29, #30). Thanks!\n\n## PS5: controller rumble works on a DualSense (#28, #29)\n\n**What was wrong.** A DualSense starts in its advanced vibration mode, where the game's two rumble levels move nothing, so crashes, collisions and nitro never vibrated the pad.\n\n**The fix.** The pad is now put in compatible mode once it is opened, so it rumbles from the game's levels like a DualShock 4. Nothing to turn on.\n\n## PS5: DualSense haptics and adaptive triggers (optional, #30)\n\nOff by default. Add these to `/data/mcla/mcla.toml` to turn them on:\n\n```toml\nmcla_pad_haptics = true\nmcla_adaptive_triggers = true\n```\n\n- **Haptics:** the pad's actuators play the low end of the game's sound plus its rumble, with extra feel from the car itself: road texture that grows with speed, a thump on each gear change, a knock on crashes and a surge while nitro burns.\n- **Adaptive triggers:** resistance on R2 (throttle) and L2 (brake), short buzzes on wheelspin, hard braking and hits, a buzz near the top of each gear, and slack triggers in menus and the pause menu.\n\nTuning options (`mcla_haptics_*`, `mcla_trigger_*`) are listed in `ps5/game/ps5_haptics.h` and `ps5/game/ps5_triggers.h`. The car's speed, gear and nitro come from a new hook in the race HUD (`src/vehicle_telemetry.cpp`); the memory paths are from LARecomp, with credit.\n\n## How far it has been checked\n\n- Rumble fix: tested on a base PS5 (FW 12.02) by ZaidNx and on a PS5 Pro (13.42): rumble on crashes, collisions and nitro, and QUIT still returns to the home screen.\n- Haptics and triggers: tested by ZaidNx on a base PS5 in free roam, races, crashes, nitro and the pause menu, an"
    },
-   "relAt": 1797934616869
+   "relAt": 1798020106685
   },
   {
    "id": "larecomp",
@@ -4385,7 +4396,7 @@
      "https://cdn2.steamgriddb.com/logo/c593683ae5766613edf709b666815920.png"
     ]
    },
-   "stars": 425
+   "stars": 428
   },
   {
    "id": "strikers",
@@ -4448,7 +4459,7 @@
     "date": "2026-11-09T14:12:54Z",
     "body": "No game data is included, you need a disc image made from your own copy of the game. The [wiki](https://github.com/new-coke/strikers/wiki) lists the supported discs and formats, and how to report a problem.\r\n\r\n**_Switch version temporarily removed due to save corruption bug. Will push a new build 10/11/26._**\r\n\r\n## Setup\r\n\r\n- [Windows](https://github.com/new-coke/strikers/wiki/Windows)\r\n- [macOS](https://github.com/new-coke/strikers/wiki/macOS)\r\n- [Linux](https://github.com/new-coke/strikers/wiki/Linux)\r\n- [Steam Deck](https://github.com/new-coke/strikers/wiki/Steam-Deck)\r\n- [Nintendo Switch](https://github.com/new-coke/strikers/wiki/Nintendo-Switch)\r\n\r\nSee also [Controls](https://github.com/new-coke/strikers/wiki/Controls), [Texture packs](https://github.com/new-coke/strikers/wiki/Texture-packs) and [Troubleshooting](https://github.com/new-coke/strikers/wiki/Troubleshooting).\r\n\r\nNot affiliated with or endorsed by Nintendo or Next Level Games.\r\n\r\n## Notes\r\n\r\n- Online multiplayer: Yes, I said I wouldn't do it, but here we are! Rollback netcode, over a local network or the internet.\r\n  - Everyone needs the same version. USA and Europe discs can play together; Japanese discs can play only Japanese.\r\n  - Online is in the bottom left corner of the main menu.\r\n  - Host: set the length, difficulty and items under Match settings, then Choose teams. Allow the firewall prompt the first time.\r\n  - Join: pick a room under Nearby rooms, join by IP address, or use Discord to invite and request to join without faffing around with IP addresses.\r\n  - Up to 4 consoles or PCs, 2 players on each.\r\n  - Switches can only play other Switches for now. Matches between a Switch and a computer drift out of sync after a few seconds. I'll try fix it in the next few weeks, along with any other multiplayer bugs.\r\n  - UPnP opens your router's port in most cases. If not, use Tailscale or ZeroTier, or forward UDP port 41210.\r\n  - **PLEASE report desyncs, crashes and freezes with your platform, how y"
    },
-   "relAt": 1797934618279
+   "relAt": 1798020108124
   },
   {
    "id": "eternaldarknessrecomp",
@@ -4499,7 +4510,7 @@
      "https://cdn2.steamgriddb.com/logo/722c8242ab6d2ee33efe15f1e1cb7f9b.png"
     ]
    },
-   "stars": 240,
+   "stars": 241,
    "rel": {
     "tag": "v0.10.0",
     "name": "Eternal Darkness Recomp 0.10.0",
@@ -4507,7 +4518,7 @@
     "date": "2026-12-18T21:41:39Z",
     "body": "**Eternal Darkness: Sanity's Requiem** as a native game for the Mac, Windows and Steam Deck / Linux. The game's files (its program, graphics, sound and music) come from your own disc.\n\n> **All four discs, on every system**: European (`GEDP01`), USA (`GEDE01`), Japanese (`GEDJ01`) and Korean (`GEDW01`), as an `.iso` or `.gcm`.\n\n## What's new in 0.10.0\n\n### Every disc\n- The **USA, Japanese and Korean discs** now work alongside the European one, with all the port's features: insanity effects, camera options, debug menu, widescreen and the light bar.\n- Each disc has its own game and its own saves. Put more than one disc in the folder: the launcher lists them, and **Play** starts that disc's game.\n  - **Mac** and **Steam Deck / Linux** build each disc's game from it the first time.\n  - **Windows** comes with all four ready-made: `play.bat` starts the one for your disc.\n- The launcher opens on the disc you started with.\n- Japanese disc: the Tome's controls and map pages and the brightness screen show your own buttons, not the GameCube's.\n\n### Insanity effects (new, spoiler-free)\n- The port has its own insanity effects, made for the machine you play on (Mac, PC, Steam Deck, PS5). They only stand in for effects the game had already rolled, only below half sanity, and her \"This isn't happening!\" follows each one.\n- The game's \"controller not found\" banner names the controller you actually use.\n\n### Debug menu (new)\n- **LT+RT+L3+R3**, or the key left of **1**.\n- Invincible, Sanity full or empty, Infinite magick and stamina, Unlimited ammo, One-hit kills, Spawn enemy, Light around you, the stamina meter, the game's own debug views, and any of its insanity effects on demand.\n\n### Display\n- **32:9** super-ultrawide; the HUD and the room-change fade reach the edges at 21:9 and 32:9.\n- **Texture filtering** (Options > Graphics): Off, 2x, 4x, 8x or 16x.\n- Widescreen movies and scenes fill the screen.\n- No HDR highlights or glow where fast-forward is offered.\n- **Fixed:** after load"
    },
-   "relAt": 1797934618797
+   "relAt": 1798020108658
   },
   {
    "id": "sms-pc-port",
@@ -4568,7 +4579,7 @@
      "https://cdn2.steamgriddb.com/logo/5dcb3acfb237e7af45f60b083a2b4305.png"
     ]
    },
-   "stars": 271,
+   "stars": 273,
    "rel": {
     "tag": "hd-cutscenes-ai-v1",
     "name": "HD Sunshine cutscenes · AI v1",
@@ -4576,7 +4587,7 @@
     "date": "2026-10-03T07:14:53Z",
     "body": "Optional AI-enhanced Sunshine cutscenes for the HD textures setting. All 21 original movies are upscaled 3× while preserving every frame, original framing and all compressed audio tracks.\n\nThe `.smpatch` assets contain enhanced video frames. The installer requires matching original movies from your own North American GMSE01 ISO, GCM or CISO and verifies each reconstructed movie before activating the pack. No audio tracks or disc image are included in these assets.\n\nUse the updated SMS Launcher and enable **HD textures** to install the texture pack and cutscenes together. For a source installation, follow `docs/HD-CUTSCENES.md` in the matching port revision.\n\nAI processing reconstructs detail; these are upscales of the original movies rather than new renders of the animation.\n"
    },
-   "relAt": 1797934619385
+   "relAt": 1798020109215
   },
   {
    "id": "sunpad",
@@ -4645,7 +4656,7 @@
     "date": "2026-12-11T14:49:32Z",
     "body": "SunPad 0.4.1 (build 23) adds Nintendo Switch Online GameCube Bluetooth controller support and fixes a crash when disconnecting controllers on 0.4.0.\n\n## What changed\n\n- **NSO GameCube controllers over Bluetooth (#94, building on #83 by @pookee).** Pair and play with Nintendo Switch Online GameCube controllers over CoreBluetooth. Player-one rumble now routes to the NSO GameCube controller before falling back to Core Haptics, stops immediately when Controller Rumble is turned off, and guards active rumble state and the input queue across threads.\n- **Controller disconnect crash fix (#93).** Core Haptics exceptions during setup, playback and teardown are now caught and cleaned up safely, preventing SIGABRT crashes when a controller disconnects (including when rumble is off).\n\n## Get it\n\nPadMint builds SunPad on an Apple silicon Mac with full Xcode. Once, in Terminal: `brew install cmake ninja llvm`. Then open PadMint, choose SunPad and click Make my copy, and install the IPA it saves with AltStore Classic, SideStore or Sideloadly. Install over 0.4.0 with the same signing setup to keep your disc image, saves and settings. See the [README](https://github.com/chrissotraidis/sunpad/blob/v0.4.1/README.md#get-sunpad).\n\nThe download on the release page is the app without its engine. It contains no game code, and opened alone it asks for a PadMint copy.\n\n## Files\n\n- `SunPad-v0.4.1-ios-unsigned.ipa`: the app without its engine, for PadMint. It contains no game code.\n- `SunPad-v0.4.1-padmint.json`: the recipe PadMint builds from.\n- `SHA256SUMS`: checksums for the files above.\n\n## Checks and limits\n\nBuilt with `scripts/build-ios-app.sh` (`SUNPAD_EMBED_ENGINE=NO`, Xcode 27.2, MoltenVK 1.4.2) and verified with `scripts/audit-ios-package.sh` (`SUNPAD_APP_ONLY=1`), `scripts/check-repository.sh` (including Core Haptics disconnect and NSO rumble/input safety tests), PadMint's content audit and the release gate. Physical iOS/iPadOS acceptance with an NSO GameCube Bluetooth controller an"
    },
-   "relAt": 1797934619880
+   "relAt": 1798020109741
   },
   {
    "id": "melee-pc",
@@ -4714,7 +4725,7 @@
     "date": "2026-12-21T22:39:21Z",
     "body": "**Beta, for testing only.** Expect crashes and missing features.\n\nYou need your own Super Smash Bros. Melee disc image. **No game data ships in\nthese artifacts** — the port reads everything, including its font atlases, from\nthe image you supply at runtime.\n\n**USA revision 2 (NTSC-U 1.02, GALE01)** is the supported disc. A Europe (PAL,\nGALP01) image boots experimentally, running the USA game code on PAL data with\nEnglish (UK) text.\n\n<!-- Published verbatim by the release job (gh release create --notes-file).\n     Per release: replace Highlights and Fixes, refresh Known issues and\n     Requirements, link earlier releases, and update the feature status table\n     in README.md (it is the single source\n     of truth for what works; nothing here may contradict it). -->\n\n## Highlights\n\n- **Kirby crash fixed.** Kirby wearing the Donkey Kong, Jigglypuff, Mewtwo or\n  Falco copy ability crashed as soon as he took knockback (#147). This was the\n  cause of most v0.4.2 access-violation crash reports (#178, #179, #180, #184,\n  #190, #191, #193).\n- **Adventure mode:** Ice Climbers now appear on Icicle Mountain (#150, #181),\n  and an enemy dropping a trophy no longer crashes the game (#149).\n- **Crash fixes:** Stamina Mode when a stage is picked (#169), Link's bow and\n  arrow (#195), Kirby's Chef sausages (#158), Kirby's up and back throws\n  freezing mid-air (#151), and saving on iOS (#161).\n- **New settings:** C-stick attacks in single-player modes (Gameplay, off by\n  default, #167); a DSU (Cemuhook) client for NSO GC Driver, DS4Windows and\n  other DSU servers (Controls, off by default, #139); Interface size up to\n  200%, and the launcher now sizes correctly on HiDPI displays (#154, #146).\n- **Upstream sync:** the decompilation is synced to doldecomp/melee\n  `cf1955f4c` (31 commits), aurora to `f77492f` (43 commits: a new present\n  path, controller profiles and GX fixes), and SDL to its 3.5 development\n  head.\n\n## Fixes\n\n- Graphics: textures drawn from a stale EFB copy, such as Jig"
    },
-   "relAt": 1797934620364
+   "relAt": 1798020110290
   },
   {
    "id": "nsmb-wii-multiplayer-recompilation",
@@ -4783,7 +4794,7 @@
     "date": "2026-11-08T05:12:13Z",
     "body": "0.5.0 rebuilds the Settings window for widescreen, adds the HD Texture Pack, puts Newer Super Mario Bros. Wii in the PC and Linux downloads, and makes the game thread faster. If you're on 0.3.0 or later, the orange **Update** button on the file select installs it. Your saves, settings and game files are kept.\n\n### Settings window, rebuilt for 16:9\n\n- **Nearly full screen**, over the pause menu's see-through dark fill, with bigger tabs, rows, buttons and prompts. With a 4:3 picture, the window shrinks to fit inside it.\n- **Video is now two tabs.** **Display** has Resolution, Aspect Ratio, Fullscreen, V-Sync and the Performance Monitor. **Graphics** has Renderer, Spinning Coins, Depth Blur, Battery Saver and Frame Interpolation.\n- **Dropdowns** for Resolution, Aspect Ratio and Frame Interpolation: pick from the list instead of stepping through every choice. Fullscreen is a plain On/Off.\n- **Original 4:3 can be picked** in Aspect Ratio, next to 16:9, 16:10 and (on screens wider than 16:9) Ultrawide. Switching between 4:3 and widescreen takes effect after a restart.\n- Cleaner buttons: no white corner gloss, bigger centred labels, one size for every tab label.\n\n### Frame Interpolation in the Settings window\n\n- **Graphics > Frame Interpolation:** Off, 120, 180, 240 or 300. It draws frames in between for smoother motion on screens above 60 Hz. It's still experimental.\n- **60, with Battery Saver.** While Battery Saver is on, 60 is offered too: it turns Battery Saver's 30 FPS back into 60 smooth frames.\n- Android keeps the setting like the others.\n\n### Mods: the HD Texture Pack\n\n- The **Mods** tab has its first mod: **Bighead's NSMBW HD Texture Pack v2.81**, with textures by Bighead, razius, jaco8, CDAMJC and Amon1995. Thanks to all of them.\n- **Download** fetches it from the pack's own download links (this project doesn't host it), checks it, unpacks it and turns it on. It's about 23 MB to download and 38 MB on disk.\n- **Turn it on and off while you play.** The first time e"
    },
-   "relAt": 1797934621252
+   "relAt": 1798020111246
   },
   {
    "id": "newsuperpaperbros",
@@ -4846,7 +4857,7 @@
     "date": "2026-11-01T18:03:49Z",
     "body": "**Fixed**\n- On screens wider than 16:9 (for example Cinematic 2.39:1), doors no longer stretch or show a second door opening beside the real one. Mario no longer stretches going in or out of pipes, or riding flip panels.\n\nWindows: unzip `NewSuperPaperBros.zip` over your old folder, or use Options → Game → Update. Linux: unpack `NewSuperPaperBros-linux.tar.gz` over your old folder. Your disc, saves and settings are kept.\n"
    },
-   "relAt": 1797934621751
+   "relAt": 1798020111809
   },
   {
    "id": "zeldawwhdrecomp",
@@ -4907,7 +4918,7 @@
      "https://cdn2.steamgriddb.com/logo/0e698a62f6084b44c546b83177dde626.png"
     ]
    },
-   "stars": 2056,
+   "stars": 2060,
    "rel": {
     "tag": "v0.6.2",
     "name": "v0.6.2",
@@ -4915,7 +4926,7 @@
     "date": "2026-12-10T04:29:14Z",
     "body": "**The Wind Waker HD, native PC port, v0.6.2**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\nAn update to v0.6.1: true 90 fps game logic in the decomp version, the game's sound with its highs back (the audio chip's own sample-rate conversion), the Boo"
    },
-   "relAt": 1797934622378
+   "relAt": 1798020112415
   },
   {
    "id": "metroid-dread-recomp",
@@ -4976,7 +4987,7 @@
      "https://cdn2.steamgriddb.com/logo/b36b959e8edd9be3b4a2b01742259810.png"
     ]
    },
-   "stars": 552,
+   "stars": 556,
    "rel": {
     "tag": "v0.7.0",
     "name": "v0.7.0",
@@ -4984,7 +4995,7 @@
     "date": "2026-12-13T16:22:45Z",
     "body": "**Downloads:** Windows → `MetroidDread-PC-v0.7.0-Windows-x64.zip`. Linux / Steam Deck → `Metroid_Dread-x86_64.AppImage`. You need your own dump of Metroid Dread 2.1.0.\n\n0.7.0 brings menus in every language the game has, controller buttons per action, code mods, a long list of options contributed by @simonwjackson, and fixes for AMD graphics, Linux and starting the game on Windows. The contributed options are off by default: the game plays as before until you change something.\n\n## Menus and controls\n- **Menus in your language (#123, #128):** the Play screen and the in-game menu follow the game's language: Japanese, Simplified and Traditional Chinese, Korean, Russian, French, Spanish (Spain and Latin America), German, Italian, Dutch and Brazilian Portuguese. Display > Language also has a menu language of its own. Chinese, Japanese and Korean use the fonts Windows or Linux already has; without one the menus stay in English.\n- **Controller buttons per action (#129):** Controls > GAME BUTTONS lists each action (Jump, Shoot, Missile Mode, Grapple Beam, ...). SET takes the next button you press; RESET goes back to the default buttons. The game's menus keep Confirm / Back where they were unless **Remapped buttons in menus too** is on, and the game's button icons show your buttons.\n- **Keyboard keys in the game's prompts (#94):** while you play with the keyboard or mouse, prompts show your keys; a controller button switches them back.\n- The mouse cursor shows in the Esc / F1 menu in fullscreen (#99).\n- **Free camera turns all the way around (Cheats):** hold L3 and use the right stick to turn the camera around what it looks at or tilt it; ZR moves it closer, ZL farther; turning the cheat off brings the game's camera back.\n\n## Mod store\n- **Mods > GET MODS** lets you browse, search and install Metroid Dread mods from GameBanana. Nothing is fetched until you open the store.\n\n## New options (by @simonwjackson, #103-#116, #119-#130)\n- **Sound:** volume rows for Music, Fanfares, A"
    },
-   "relAt": 1797934622852
+   "relAt": 1798020112953
   },
   {
    "id": "mp4-recomp",
@@ -5045,7 +5056,7 @@
     "date": "2026-11-23T02:55:57Z",
     "body": "Native Linux build of Metroid Prime 4: Beyond as a single AppImage, and now a Windows build too. **Bring your own copy:** no Nintendo files are included; the first-run setup verifies your dumped ExeFS + RomFS and compiles the game on your machine.\n\n```bash\nchmod +x Metroid_Prime_4_Recomp-x86_64.AppImage\n./Metroid_Prime_4_Recomp-x86_64.AppImage\n```\n\n**Windows:** download `MetroidPrime4Recomp-PC-v2026.11.23.0256.zip`, extract it anywhere with about 30 GB free, and run `Metroid Prime 4 Beyond.exe` in the `Metroid Prime 4 Beyond` folder. Setup and the compiler are included. The Windows work comes from a contributor (pull request #13), who played it on Windows; the build itself is made by GitHub Actions from this repository. It has not been tested on Windows by this repository's maintainer, so please report problems under Issues with `Metroid Prime 4 Beyond.log` from the game folder.\n\n**Linux:** the game is installed in `~/.local/share/MetroidPrime4Recomp` (set `MP4_RECOMP_HOME` to use another folder). If you ran an earlier build, its `~/.local/share/MetroidBeyondRecomp` folder is moved there on the first start, with your saves, compiled game and shader cache.\n\n**New in the 2026-11-08 update**\n- Fixed: the Ice Belt lake's fog was far too thick and hid the enemies (compressed 3D textures were only partly decoded). The first start after updating asks for a REBUILD of the game code, which takes a few minutes.\n- Built-in cheats on the Gameplay page and the in-game Cheats page, off by default: no ammo use, infinite health, infinite jumps, any elemental shot, one-hit kills and more. Based on the [GBAtemp cheat research](https://gbatemp.net/threads/metroid-prime-4-beyond-010019a01e2f2000.677778/) by Gamerjin, Luffysan and ZiT866. Some are still being tested, and Walk through walls can get you stuck, so keep a save.\n- Green Energy 10x option, after the [mod by melos444](https://gamebanana.com/mods/734159).\n- AUTO-SET now picks a Low, Medium, High or Ultra profile from your graph"
    },
-   "relAt": 1797934623367
+   "relAt": 1798020113496
   },
   {
    "id": "letsgo-recomp",
@@ -5104,7 +5115,7 @@
      "https://cdn2.steamgriddb.com/logo/c37153514dad2c2e712fa32a8de14545.png"
     ]
    },
-   "stars": 352,
+   "stars": 353,
    "rel": {
     "tag": "v0.7.8",
     "name": "v0.7.8: shiny and size in wild battles, A / B swap layout",
@@ -5112,7 +5123,7 @@
     "date": "2026-11-21T21:02:38Z",
     "body": "Wild battles keep the touched Pokémon's shiny and size, and a controller layout that swaps only A and B.\n\n**Fixed**\n- **Wild battles keep the touched Pokémon's shiny and size** (#67): a shiny or a huge / tiny Pokémon on the map came into the battle as an ordinary one. Its shiny colours, height and weight now carry over, as in the game's own capture (tested in both games with a shiny and with the largest size). Battle models are drawn at one size, as in the game; the size is in the Pokémon's data.\n\n**New**\n- **Controller layout \"Nintendo, A / B swapped\"** (#66): A on the bottom button and B on the right, with X and Y where Nintendo has them, for button prompt mods made that way (the launcher's Game page; `pad_layout = swap_ab` in `larecomp.ini`).\n\n**To update**: close the game and unzip over your folder; your saves, settings and mods stay. Coming from 0.7.6 or 0.7.7, the game code is not rebuilt; from an older version, the first start rebuilds it once, by itself.\n"
    },
-   "relAt": 1797934623981
+   "relAt": 1798020114105
   },
   {
    "id": "recompia",
@@ -5164,7 +5175,7 @@
      "https://cdn2.steamgriddb.com/logo/7dabbad140fd98a6ce46c966fa4f0e66.png"
     ]
    },
-   "stars": 1349,
+   "stars": 1355,
    "rel": {
     "tag": "v0.25.11",
     "name": "Recompia 0.25.11 (build C: Cerberus Hotfix a11)",
@@ -5172,7 +5183,7 @@
     "date": "2026-12-22T07:25:30Z",
     "body": "\n**Update** in the desktop launcher or install the new Android APK over your current version. Your saves and translated shaders are kept. No **Set up again** is needed. On Adreno, the first session may stutter briefly while the driver compiles shaders for the corrected shadow scales.\n\n### Android\n- Powerful phones can now select **FSR 3** under Upscaler.\n- Android recognizes complete game dumps that read all RomFS files directly from a `.nup` package. This fixes #1400.\n- Renaming a player keeps their custom nickname. New players inherit the phone's menu setting.\n- Reduced frame hitches by spreading idle memory cleanup across frames. Small texture uploads reuse memory, and temporary texture buffers are released sooner.\n- Corrected shadows when shadow quality and map scale interact. Reduced the work Mali GPUs do at lower resolutions.\n- Reduced CPU work for audio processing, game code dispatch and texture lookups on supported phones.\n\n### Graphics and performance\n- SGSR 2 sharpens dark and bright edges more evenly and uses fewer passes. The optional `sgsr2_still` setting steadies a stationary view but can leave trails behind moving objects.\n- FSR 3 now uses the correct world scale and avoids automatic exposure on SDR images. On game 3.0.0, the ground marker moves with the ground when using temporal upscaling.\n- Fixed a timing issue when presenting frames and a case where a graphics flush request could be lost.\n- Reduced idle CPU use, repeated controller vibration commands and work spent checking inactive menus.\n\n### Developer tools\n- Added a developer teleport option and Android tools for performance comparisons and extended runs.\n\n### Contributors\n- Thanks to @Copexit for 24 PRs covering graphics, performance, audio, input, player profiles and developer tools (#1386, #1387, #1388, #1389, #1390, #1391, #1392, #1393, #1394, #1395, #1396, #1397, #1398, #1402, #1403, #1406, #1407, #1408, #1409, #1410, #1411, #1412, #1413, #1414).\n- Thanks to @chrisdanbg for fixing Android"
    },
-   "relAt": 1797934624651
+   "relAt": 1798020114721
   },
   {
    "id": "super-odyssey-pc-recomp",
@@ -5233,7 +5244,7 @@
      "https://cdn2.steamgriddb.com/logo/646af8b531801cf21f01ed5a3f7d35ff.png"
     ]
    },
-   "stars": 986,
+   "stars": 997,
    "rel": {
     "tag": "v1.5.2",
     "name": "1.5.2",
@@ -5241,7 +5252,7 @@
     "date": "2026-12-22T00:05:03Z",
     "body": "## New\n\n- **FSR 3.1 on Linux and the Steam Deck** (Graphics > Upscale method): AMD's FSR 3.1.4 now runs there next to FSR 2. In docked mode on my Steam Deck, 720p to 1080p took about 6.7 ms a frame, against 7.3-9.1 ms for FSR 2. Like the other temporal upscalers, it doesn't work in Handheld mode yet.\n- **Mouse pointer in the game's look** (Controls, on by default): a red arrow with Mario's cap. Turn it off for the normal system arrow.\n- **DLSS 310.9.16**: NVIDIA's newest version, with bug fixes. The picture and speed looked the same in my tests.\n- **Achievements on RecompLauncher**: a loaded save now also counts the story steps you already passed. Five more achievements (two in the Sand Kingdom, one each in the Mushroom and Metro Kingdoms, and all of Captain Toad's moons) are ready in the game, but can't unlock until RecompLauncher's list is updated.\n\n## Fixed\n\n- **AMD graphics cards on Windows** (#345, #348): only the one shader rule behind the crashes is now off on AMD's Windows driver, instead of the whole feature. Thanks to @meishuguo for this one.\n- **Black ground in the Cap Kingdom** (#352): it could appear with dynamic resolution on when the window size wasn't an exact multiple of the game's own, such as 1365x768.\n- **HDR and Bloom Off** (#307): both could stop working when anti-aliasing or an upscaler was used with dynamic resolution or Handheld mode.\n- **Dark line at the right or bottom edge** with FSR and XeSS on AMD graphics cards on Windows. I could only test this on a Radeon 780M.\n- **Shader stutter**: more shaders are prepared ahead, from a tour of every kingdom.\n- **Steam Deck**: a few percent less work for the processor in busy places such as New Donk City.\n- **Mac download**: 1.5.1 didn't get one because the Mac version failed to build. It builds again, and is added to this release a little after the others.\n"
    },
-   "relAt": 1797934625183
+   "relAt": 1798020115456
   },
   {
    "id": "smo-recomp",
@@ -5362,15 +5373,15 @@
      "https://cdn2.steamgriddb.com/logo/1e7315a31bc800e90ec22cdf81497c3b.png"
     ]
    },
-   "stars": 461,
+   "stars": 465,
    "rel": {
-    "tag": "v0.1.16",
-    "name": "XC2 Recomp 0.1.16",
-    "url": "https://github.com/AksharDP/xc2-recomp/releases/tag/v0.1.16",
-    "date": "2026-12-21T02:07:28Z",
-    "body": "## What's Changed\n* FSR gets the game's reactivity mask, resets at camera cuts, and offers its own sharpening by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/289\n* Keep CPU writes in ranges a submission writes back to its VRAM mirror (issue 189 opening clouds) by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/298\n* Events Theater cutscenes run at 30 fps again by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/294\n* Add post-process anti-aliasing (FXAA) of the 3D scene by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/296\n* Add SMAA 1x as a post-process anti-aliasing choice by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/300\n* RecompLauncher asks for prod.keys as a file for this game by @Xarishark in https://github.com/AksharDP/xc2-recomp/pull/295\n* The installer docs describe prod.keys as a file picked for this game by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/301\n* Keep the exact requested shape when the game resolution is cut down for memory by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/302\n* Scale glow layers sized by the 3D scene (issue 172) by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/303\n* Write a full crash report to its own file on a crash, fatal error or stall by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/167\n* Copy back only the bytes the GPU changed from a VRAM mirror (issue 158) by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/163\n* Run the geometry stage so depth of field no longer draws a dot grid (issue 171) by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/305\n* Draw clean Xbox, PlayStation and keyboard battle and salvage buttons (issue 306) by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/307\n* Draw the set's icons on the controls pages the D-pad opens in the field by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/308\n* Redraw the Xbox and PlayStation prompts for any controller rebind, controls page"
+    "tag": "v0.1.17",
+    "name": "XC2 Recomp 0.1.17",
+    "url": "https://github.com/AksharDP/xc2-recomp/releases/tag/v0.1.17",
+    "date": "2026-12-22T19:46:02Z",
+    "body": "## What's Changed\n* Keep the extraction when an update brings a new expected file by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/434\n* Version 0.1.17 by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/435\n* Key the resolve cache on the chunk that filled each slot by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/442\n* Run the game's batch queue on the host by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/447\n* Make no FSR contexts in the menu's check on integrated GPUs by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/443\n* Fix the Steam Deck title-screen clouds and the vkBasalt crash at start by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/445\n* Import game memory on AMD integrated GPUs that leave less than about 14 GB of system memory by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/448\n* Give VRAM mirrors memory only where the GPU reads them, and use smaller memory blocks on integrated GPUs by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/449\n* Skip scenery whose shaders are not ready instead of stopping the picture in new areas by @AksharDP in https://github.com/AksharDP/xc2-recomp/pull/451\n\n\n**Full Changelog**: https://github.com/AksharDP/xc2-recomp/compare/v0.1.16...v0.1.17"
    },
-   "relAt": 1797934626578
+   "relAt": 1798020116877
   },
   {
    "id": "xcx-recomp",
@@ -5418,15 +5429,15 @@
      "https://cdn2.steamgriddb.com/logo/b09c6956ef82c1fc6cbf3b8965906554.png"
     ]
    },
-   "stars": 472,
+   "stars": 474,
    "rel": {
-    "tag": "v0.2.0",
-    "name": "XCX Recomp 0.2.0",
-    "url": "https://github.com/jmars125/xcx-recomp/releases/tag/v0.2.0",
-    "date": "2026-12-17T15:40:33Z",
-    "body": "## XCX Recomp 0.2.0\r\n\r\nThe biggest update so far, with 135 pull requests since 0.1.23.\r\n\r\n**Highlights**\r\n- **Simulated online:** play in a squad of BLADEs made on your PC, with squad tasks, no server needed (by TechnoOerba).\r\n- **Battles your way:** shorter results, field music that plays on through ordinary fights, and lines that show who is attacking whom (by TechnoOerba).\r\n- **Shaders ready before you play:** Setup prepares them for your graphics card during the install (by TechnoOerba).\r\n- **Smoother on the Steam Deck:** it holds 40 fps with the default settings (by TechnoOerba).\r\n- **AMD FSR 4** upscaling for Radeon RX 9000, 7000 and 6000 cards, set up for you by Setup (by JulienLEUILLIER).\r\n- **Fixes:** grass flicker on Radeon RX 9000 cards, washed-out HDR, start-up crashes, and more of the game at the console's pace above 30 fps (by JulienLEUILLIER and TechnoOerba).\r\n- **New lands:** mods can add regions of their own to Mira (by TechnoOerba).\r\n- **30 save slots**, as pages on the game's own Save and Load screens (by WarpedEdge).\r\n- **Credit where it's due:** a new Credits tab in the F1 menu lists the people and projects behind XCX Recomp, and each setting says who built it (by TechnoOerba). Want to help make it better? Code, testing and ideas all get recognized: [here's how to contribute](https://github.com/jmars125/xcx-recomp/blob/master/CONTRIBUTING.md).\r\n\r\nThanks to everyone who reported and tested, to @WarpedEdge, @JulienLEUILLIER, @m90403, @Xarishark, @Zey0829, @GJJS and @simonwjackson for their pull requests, and to @TechnoOerba for most of this release.\r\n\r\n**Special thanks to our testers**\r\n\r\nThese players ran the test builds and told us what worked and what didn't:\r\n- @Azurei2525 tested all three release candidates on an RX 9070 XT, caught the New LA slowdown (#521) and the broken Barracks (#523) before release, and checked every fix for them.\r\n- @Mayoringram: the crash after the New Game opening movie (#310).\r\n- @itemer9-cmd: the cheats with Max Fun"
+    "tag": "v0.2.1",
+    "name": "XCX Recomp 0.2.1",
+    "url": "https://github.com/jmars125/xcx-recomp/releases/tag/v0.2.1",
+    "date": "2026-12-23T06:06:43Z",
+    "body": "## XCX Recomp 0.2.1\r\n\r\nA patch for 0.2.0 with six fixes: crashes above 1080p, black grass on AMD cards, the Data Miner mission and its cause in simulated online, cheats with their own code, and Linux Setup.\r\n\r\nThanks to @HK47196 and @ShannoonRuaaa for their pull requests, and to everyone who reported these. Special thanks to @HK47196 for tracing why simulated online kept breaking quests and the Barracks, and for designing the fix in #707.\r\n\r\n**Special thanks to our testers**\r\n- @OkamiNoKage: the Data Miner mission in simulated online (#700), found on 0.2.0 and confirmed fixed in the test build.\r\n- @CubicReg: the weapon editor cheat (#681), and working out that its sheet was made for an older game version.\r\n\r\nUpdating from 0.2.0 with the normal setup keeps your save and settings. Setup rebuilds the game for the fixes, so the update takes a few minutes.\r\n\r\n**Crashes**\r\n- Random crashes during long sessions or fast travel above 1080p, from the render-target pool running out of memory. 7680x2160 and 8K are no longer offered in F1 > Display, and a saved size that doesn't fit falls back to the largest size of the same shape that does (#720, #602, #717, by HK47196).\r\n\r\n**Graphics**\r\n- The fix for grass flickering black is now on by default on every AMD card, not only Radeon RX 9000 (#579, #220, #251, #310, by TechnoOerba).\r\n\r\n**Game and menus**\r\n- Setup now builds cheats that keep their code cave in the game's data, so they no longer stop the game with a \"no function\" error (#699, #681, by TechnoOerba).\r\n- Setup names the address when a cheat branches to code it can't build, instead of building a cheat that stops the game (#699, #681, by TechnoOerba).\r\n- Simulated online: mission objects no longer vanish while in a squad, such as the Skell wreckage of Data Miner (#703, #700, by TechnoOerba).\r\n- Simulated online: being in a squad no longer counts as being in a co-op room, the shared cause behind the Data Miner and Barracks problems, so any other part of the game that checks"
    },
-   "relAt": 1797934627105
+   "relAt": 1798020117387
   },
   {
    "id": "longshot",
@@ -5442,15 +5453,15 @@
    "art": {
     "id": 5532594,
     "name": "The Legend of Zelda: Ocarina of Time",
-    "icon": "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
+    "icon": "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
     "bg": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
     "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
     "icons": [
-     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
      "https://cdn2.steamgriddb.com/grid/5418616f92f0dd541a21ac6a025f4db7.jpg",
      "https://cdn2.steamgriddb.com/grid/a35042f06ced21ea32707894c9469b4c.png",
      "https://cdn2.steamgriddb.com/grid/23049c7f95172d4ff35f659d4cd0beb3.png",
+     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/0f8a3a4ade2db56faad8cece2a2977ec.jpg",
      "https://cdn2.steamgriddb.com/grid/9ff04ae82ef6f710c5955c478a69bec1.png",
      "https://cdn2.steamgriddb.com/grid/edc91a64d29e7799e2e9499fca902bb9.png",
@@ -5489,13 +5500,13 @@
     ]
    },
    "rel": {
-    "tag": "v4.2.0",
-    "name": "Longshot v4.2.0",
-    "url": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.2.0",
-    "date": "2026-12-19T00:57:04Z",
-    "body": "# 🎮 To play, get the Longshot Launcher\n\n### [🪟 &nbsp;Download the launcher for Windows](https://longshot.magicbean.dev/download/launcher/stable/windows)\n\n### [🐧 &nbsp;Download the launcher for Linux (AppImage)](https://longshot.magicbean.dev/download/launcher/stable/linux)\n\nWindows without installing: [portable zip](https://longshot.magicbean.dev/download/launcher/stable/windows-portable) · [the launcher's newest stable release](https://longshot.magicbean.dev/download/launcher/stable)\n\n**Don't download the files below:** they're the builder the launcher installs for you.\n\n---\n\n<!-- longshot-launcher:release-notes -->\n\n:tada: 335 pull requests were merged in this version!\n\n## What's new in v4.2.0\n\n**📰 [Read the announcement: Longshot 4.2](https://longshot.magicbean.dev/news/longshot-4-2-0/)**\n\n**Faster on Steam Deck, and a way to see what you missed.** v4.2 runs 7 to 17 % faster on Steam Deck, shows what's left to find on your save, and adds a benchmark to the game.\n\n**A faster game.** v4.1.0 against 4.2 (`2843429f`), the median of three runs each (average fps, 1% low), the top three of four areas for each setup. Native with no upscaler, except the 4K set:\n- Steam Deck (SteamOS) at 1280x800: Goron City 36.2 → 42.5 fps (+17 %), 1% low +32 %; Zora's River 29.9 → 34.4 fps (+15 %), 1% low 18.7 → 29.8; the Market 29.4 → 32.9 fps (+12 %), 1% low +10 %.\n- RX 580 with a Core i7-9700K (Linux) at 1080p: Zora's River 49 → 53 fps (+8 %), 1% low +11 %; Goron City 64 → 68 fps (+8 %), 1% low +10 %; Hyrule Field 56 → 59 fps (+6 %), 1% low +5 %.\n- RTX 5080 with a Ryzen 9 9900X3D (Windows 11) at 1080p (measured separately, each version's default settings): Goron City 186 → 228 fps (+23 %), 1% low +22 %; the Market 144 → 164 fps (+13 %), 1% low +14 %; Zora's River 184 → 198 fps (+8 %), 1% low +11 %.\n- RTX 3090 with a Ryzen 9 7900X (Linux) at 4K, DLSS from 1080p: Goron City 125 → 138 fps (+11 %), 1% low +10 %; Hyrule Field 116 → 128 fps (+10 %), 1% low +11 %; Zora's River 109 → 118 "
+    "tag": "v4.3.1",
+    "name": "Longshot v4.3.1",
+    "url": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.3.1",
+    "date": "2026-12-23T07:23:35Z",
+    "body": "# 🎮 To play, get the Longshot Launcher\n\n### [🪟 &nbsp;Download the launcher for Windows](https://longshot.magicbean.dev/download/launcher/stable/windows)\n\n### [🐧 &nbsp;Download the launcher for Linux (AppImage)](https://longshot.magicbean.dev/download/launcher/stable/linux)\n\nWindows without installing: [portable zip](https://longshot.magicbean.dev/download/launcher/stable/windows-portable) · [the launcher's newest stable release](https://longshot.magicbean.dev/download/launcher/stable)\n\n**Don't download the files below:** they're the builder the launcher installs for you.\n\n---\n\n<!-- longshot-launcher:release-notes -->\n\n:tada: 3 pull requests were merged in this version!\n\n## What's new in v4.3.1\n\nA small update with three fixes for 4.3.0.\n\n- **AMD handhelds and graphics cards on Linux:** 4.3.0 raised the graphics chip's clocks on every AMD GPU, when only the Steam Deck was meant to get that. This should fix the ROG Ally and the Legion Go turning off while shaders are being prepared, and the higher power use some players saw on AMD cards. The Steam Deck keeps its 4.3 speed. By omgitsgela.\n- **Controls, *Bindings* opens again** instead of stopping the menu. By llun.\n- **Christmas:** the wreath floating in the air above the Market street is gone. By omgitsgela.\n\nIf your handheld still turns off on 4.3.1, please [tell us](https://git.magicbean.dev/MagicBeanDev/Longshot/issues/4513).\n\nFor everything else in 4.3, [read the announcement](https://longshot.magicbean.dev/news/longshot-4-3-0/).\n\n## v4.3.1 (2026-12-23)\n\n### Fixes\n\n- **christmas:** Wayward wreath finds a new home (#4508)\n- **menu:** Controls > Bindings no longer stops the Insert menu (#4515)\n- **vk:** Hold the GPU clock's peak state on the Steam Deck only (#4518)\n"
    },
-   "relAt": 1797934627210
+   "relAt": 1798020117565
   },
   {
    "id": "heylisten",
@@ -5511,15 +5522,15 @@
    "art": {
     "id": 5532594,
     "name": "The Legend of Zelda: Ocarina of Time",
-    "icon": "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
+    "icon": "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
     "bg": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
     "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
     "icons": [
-     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
      "https://cdn2.steamgriddb.com/grid/5418616f92f0dd541a21ac6a025f4db7.jpg",
      "https://cdn2.steamgriddb.com/grid/a35042f06ced21ea32707894c9469b4c.png",
      "https://cdn2.steamgriddb.com/grid/23049c7f95172d4ff35f659d4cd0beb3.png",
+     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/0f8a3a4ade2db56faad8cece2a2977ec.jpg",
      "https://cdn2.steamgriddb.com/grid/9ff04ae82ef6f710c5955c478a69bec1.png",
      "https://cdn2.steamgriddb.com/grid/edc91a64d29e7799e2e9499fca902bb9.png",
@@ -5557,7 +5568,7 @@
      "https://cdn2.steamgriddb.com/logo/1d8a31c2a4d5661768b78c9960de7021.png"
     ]
    },
-   "stars": 348,
+   "stars": 347,
    "rel": {
     "tag": "v0.4.4",
     "name": "HeyListen v0.4.4",
@@ -5565,7 +5576,7 @@
     "date": "2026-11-29T20:39:34Z",
     "body": "# HeyListen v0.4.4\n\nHeyListen turns **your own** Switch 2 copy of *The Legend of Zelda: Ocarina of Time* into a native Windows and Linux\ngame. The release holds only the **HeyListen Builder**: no game code, data, keys or shaders. You dump your own game as a\n`.nup`, the builder reads it, translates and compiles the game on your PC, prepares its shaders, and starts it. See the\n[user guide](https://github.com/Sacrappy/HeyListen/blob/main/docs/USER_GUIDE.md).\n\n🎮 To play, download the HeyListen Builder\n=====\n### [🪟  Download the Builder for Windows](https://github.com/Sacrappy/HeyListen/releases/download/v0.4.4/HeyListenBuilder.exe)\n### [🐧  Download the Builder for Linux (AppImage)](https://github.com/Sacrappy/HeyListen/releases/download/v0.4.4/HeyListen-v0.4.4-Linux-x64.AppImage)\nRun it, pick your own `.nup` (Switch 2, version 131072): it builds the game on your PC and starts it. Nothing of the game is in\nthese files.\n\nAlso on [RecompLauncher](https://recomplauncher.com), if you use it: HeyListen is in its library, with the same build done for you\n(`HeyListen-v0.4.4-Windows-x64.zip` below is what the launcher installs; you don't need to download it).\n\n**Shaders are prepared again once, and the game's code is translated again once** with this release: the first start\nafter updating takes a few minutes longer, and the first session builds the driver's pipelines as you play, so it\nstutters more than usual. The second start is smooth again.\n\nv0.4.4, new since v0.4.3\n-----\n\n## New options\n\n* **First person** (ToxicToucan; Gameplay tab, off by default): the camera sits at Link's eyes, with his head hidden so his\n  body and what he holds come into view. It turns with the mouse one to one, keeps Navi out of the picture and eases the\n  eye out while Link is in the air.\n* **Volume** (Chad-; Gameplay tab): the game's whole sound from 0% to 100%, heard at once.\n* **Sprint with L3** (Controls tab): Off, Hold or Toggle.\n* **Texture resolution: High / Low** (Graphics tab): Low leav"
    },
-   "relAt": 1797934627717
+   "relAt": 1798020118179
   },
   {
    "id": "relink",
@@ -5581,15 +5592,15 @@
    "art": {
     "id": 5532594,
     "name": "The Legend of Zelda: Ocarina of Time",
-    "icon": "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
+    "icon": "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
     "bg": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
     "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
     "icons": [
-     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
      "https://cdn2.steamgriddb.com/grid/5418616f92f0dd541a21ac6a025f4db7.jpg",
      "https://cdn2.steamgriddb.com/grid/a35042f06ced21ea32707894c9469b4c.png",
      "https://cdn2.steamgriddb.com/grid/23049c7f95172d4ff35f659d4cd0beb3.png",
+     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/0f8a3a4ade2db56faad8cece2a2977ec.jpg",
      "https://cdn2.steamgriddb.com/grid/9ff04ae82ef6f710c5955c478a69bec1.png",
      "https://cdn2.steamgriddb.com/grid/edc91a64d29e7799e2e9499fca902bb9.png",
@@ -5627,7 +5638,7 @@
      "https://cdn2.steamgriddb.com/logo/1d8a31c2a4d5661768b78c9960de7021.png"
     ]
    },
-   "stars": 605,
+   "stars": 604,
    "rel": {
     "tag": "v0.7.9.5",
     "name": "v0.7.9.5",
@@ -5635,7 +5646,7 @@
     "date": "2026-12-07T13:33:39Z",
     "body": "## What's new\n\n**0.7.9.5: ReLink's biggest update so far.** The game's logic, its mods and the Insert menu were rebuilt, and this version\nbrings in a long list of renderer, input, audio and launcher fixes, plus the fixes of the pull requests you sent us.\n\n**Before you update:**\n- The game is built again in full, and the shaders are prepared again, one time. Plan for a longer first build than usual.\n- The Insert menu is new. If a setting looks wrong after the update, set it again in the menu.\n- Recording a frame on several threads (the \"parallel replay\" that was on by default in 0.7.9.4) is now **off by default**:\n  in this version it was slower on our PC. `RX_VK_PARALLEL=4` in `relink_env.txt` turns it on again.\n\nEvery figure below is from our PC (Ryzen 5 5500, RTX 3060 Ti, 16 GB) unless said otherwise.\n\n### A new Insert menu and game settings\n- The menu is rebuilt: tabs with sections, a compact tuning bar, quality presets, Output resolution from your screen's modes,\n  Render resolution as a slider, V-Sync (Auto, On, Off) and frame rate caps, and an FPS counter with frame times and a graph.\n- **Controller prompts and face buttons follow the first controller connected** (Switch layout on Switch controllers, Xbox\n  layout on Xbox, PlayStation, Steam and other PC controllers). Rebinding a face button on the Controls page picks a fixed\n  layout.\n- **Menu with Select+Start** (thanks RootChad): pressing Select and Start together can go to the game only; Home still opens\n  the menu.\n- The left stick moves through the menu as the D-pad does; clicks on a mod's options work in the Mods tab.\n- Mods: a new mod system (your own mods go in the game's `mods` folder).\n\n### Fixes\n- **Sound above 60 fps**: the sound effects no longer go silent after a minute or two.\n- **Indoor lighting flicker with DLSS** (issues 198 and 163, thanks RootChad): the see-through mask no longer counts the\n  jitter's shift of lit edges as change.\n- **Cards without mesh shaders** (GTX 10/16, RX 6000 and ol"
    },
-   "relAt": 1797934628212
+   "relAt": 1798020118740
   },
   {
    "id": "nx2navi",
@@ -5651,15 +5662,15 @@
    "art": {
     "id": 5532594,
     "name": "The Legend of Zelda: Ocarina of Time",
-    "icon": "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
+    "icon": "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
     "bg": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
     "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
     "icons": [
-     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
      "https://cdn2.steamgriddb.com/grid/5418616f92f0dd541a21ac6a025f4db7.jpg",
      "https://cdn2.steamgriddb.com/grid/a35042f06ced21ea32707894c9469b4c.png",
      "https://cdn2.steamgriddb.com/grid/23049c7f95172d4ff35f659d4cd0beb3.png",
+     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/0f8a3a4ade2db56faad8cece2a2977ec.jpg",
      "https://cdn2.steamgriddb.com/grid/9ff04ae82ef6f710c5955c478a69bec1.png",
      "https://cdn2.steamgriddb.com/grid/edc91a64d29e7799e2e9499fca902bb9.png",
@@ -5697,7 +5708,7 @@
      "https://cdn2.steamgriddb.com/logo/1d8a31c2a4d5661768b78c9960de7021.png"
     ]
    },
-   "stars": 4331,
+   "stars": 4326,
    "rel": {
     "tag": "v0.12.0",
     "name": "NX2navi 0.12.0",
@@ -5705,7 +5716,7 @@
     "date": "2026-11-15T04:53:06Z",
     "body": "NX2navi and Triforce have merged and go on as Triforce.\n\n- This update turns NX2navi's launcher into the door to Triforce: one window that starts Triforce Setup, Triforce's\n  launcher.\n- Nothing of NX2navi is removed or changed: your built game, your saves and your settings stay where they are.\n- **Play NX2navi** in that window still starts the game you have, for as long as you want it.\n- Triforce builds the game from your own files, as NX2navi did, and its Convert saves page brings your NX2navi saves\n  over.\n\n## Good to know\n\n- **Already have NX2navi:** the launcher updates itself to this version at its next check, as for any update. There is\n  nothing to download by hand.\n- **New here:** get Triforce from https://triforceproject.com. This release carries no setup.\n- **What is no longer in the launcher:** its own pages for settings, mods, rebuilding the game, saves and Add to\n  Steam. The game's own settings menu is unchanged.\n- **Mods:** Play NX2navi starts the game as it is in its folder. A mod added after this update is not built in.\n- **Steam:** a shortcut made with Add to Steam opens this window; choose Play NX2navi there.\n- **Convert saves in Triforce v0.3.6** asks for the folder with your saves: it is the one the window shows as\n  *Your NX2navi game and saves* (Copy path).\n- **Uninstalling NX2navi** from Windows' Apps list works as before and asks before it removes the game folder.\n- **Linux:** the AppImage has no updater and is not changed by this release.\n\nThe window's source is in [`handover/`](https://github.com/tangerineturtle1/NX2navi/tree/main/handover).\n"
    },
-   "relAt": 1797934628807
+   "relAt": 1798020119329
   },
   {
    "id": "rekarina",
@@ -5729,15 +5740,15 @@
    "art": {
     "id": 5532594,
     "name": "The Legend of Zelda: Ocarina of Time",
-    "icon": "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
+    "icon": "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
     "bg": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
     "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
     "icons": [
-     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
      "https://cdn2.steamgriddb.com/grid/5418616f92f0dd541a21ac6a025f4db7.jpg",
      "https://cdn2.steamgriddb.com/grid/a35042f06ced21ea32707894c9469b4c.png",
      "https://cdn2.steamgriddb.com/grid/23049c7f95172d4ff35f659d4cd0beb3.png",
+     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/0f8a3a4ade2db56faad8cece2a2977ec.jpg",
      "https://cdn2.steamgriddb.com/grid/9ff04ae82ef6f710c5955c478a69bec1.png",
      "https://cdn2.steamgriddb.com/grid/edc91a64d29e7799e2e9499fca902bb9.png",
@@ -5790,15 +5801,15 @@
    "art": {
     "id": 5532594,
     "name": "The Legend of Zelda: Ocarina of Time",
-    "icon": "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
+    "icon": "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
     "bg": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
     "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
     "icons": [
-     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
      "https://cdn2.steamgriddb.com/grid/5418616f92f0dd541a21ac6a025f4db7.jpg",
      "https://cdn2.steamgriddb.com/grid/a35042f06ced21ea32707894c9469b4c.png",
      "https://cdn2.steamgriddb.com/grid/23049c7f95172d4ff35f659d4cd0beb3.png",
+     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/0f8a3a4ade2db56faad8cece2a2977ec.jpg",
      "https://cdn2.steamgriddb.com/grid/9ff04ae82ef6f710c5955c478a69bec1.png",
      "https://cdn2.steamgriddb.com/grid/edc91a64d29e7799e2e9499fca902bb9.png",
@@ -5851,15 +5862,15 @@
    "art": {
     "id": 5532594,
     "name": "The Legend of Zelda: Ocarina of Time",
-    "icon": "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
+    "icon": "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
     "bg": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
     "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
     "icons": [
-     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/9d0bcee684fba4ae0cd9193551f6b522.png",
      "https://cdn2.steamgriddb.com/grid/5418616f92f0dd541a21ac6a025f4db7.jpg",
      "https://cdn2.steamgriddb.com/grid/a35042f06ced21ea32707894c9469b4c.png",
      "https://cdn2.steamgriddb.com/grid/23049c7f95172d4ff35f659d4cd0beb3.png",
+     "https://cdn2.steamgriddb.com/grid/0973a15929d61f88ce74cce6e4a9f48f.png",
      "https://cdn2.steamgriddb.com/grid/0f8a3a4ade2db56faad8cece2a2977ec.jpg",
      "https://cdn2.steamgriddb.com/grid/9ff04ae82ef6f710c5955c478a69bec1.png",
      "https://cdn2.steamgriddb.com/grid/edc91a64d29e7799e2e9499fca902bb9.png",
@@ -5897,7 +5908,7 @@
      "https://cdn2.steamgriddb.com/logo/1d8a31c2a4d5661768b78c9960de7021.png"
     ]
    },
-   "stars": 124,
+   "stars": 123,
    "rel": {
     "tag": "v1.1.10",
     "name": "Ocarina Reborn v1.1.10",
@@ -5905,7 +5916,7 @@
     "date": "2026-12-07T02:13:26Z",
     "body": "**Ocarina Reborn v1.1.10 — Stability Fixes**\n\n**🛠️ Stability**\n- Fixed a rare start failure on AMD graphics cards: the game no longer gives up when the driver briefly reports an error right after the window opens.\n- Fixed a case where a newly started game thread could take over an old thread's state and silently not start.\n- Safer graphics data handling: lists of textures, images and buffers are fully checked before they are read.\n\n**💬 Dialogue**\n- With **Text speed** above Normal, the sages' last words on the white screen after a temple are no longer cut off. That screen now keeps the game's own pace so the voice finishes; all other dialogue stays as fast as you chose.\n\n**ℹ️ Updating**\n- Install over your existing version, then let the launcher update the game. The game code is rebuilt once, so it takes a few minutes longer than usual.\n- Shader caches stay: no full shader preparation is needed for this update. Saves and settings stay.\n\n**📊 Help us improve**\n- If you notice stutters or crashes, press **Ctrl+F8** when it happens, close the game and create a **Debug Package** in the launcher.\n- Post it in **#post-your-logs-here** with the area and what happened.\n\nThanks for testing! 💙\n\n[Ocarina Reborn](https://ocarina-pc-native-build.github.io/)\n\nInstaller SHA-256:\n`acd2ab88b7cae84341402dd477cd3142b959783cbca58a27ff744ede727fcc27`\n\n[Corresponding source](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp/releases/download/v1.1.10/Ocarina-Reborn-v1.1.10-Source.zip) · [Build instructions](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp/blob/v1.1.10/BUILDING.md)\n"
    },
-   "relAt": 1797934629284
+   "relAt": 1798020119922
   }
  ]
 }
